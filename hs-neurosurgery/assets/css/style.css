@@ -1,0 +1,331 @@
+/* HS신경외과의원 — 공식 브랜드 웜 모카(#5F4A45)·에스프레소(#2D1F1A)·샴페인 골드(#C9A96E) 디자인 */
+:root {
+  --mocha: #78605B;
+  --mocha-dark: #5F4A45;
+  --espresso: #2D1F1A;
+  --espresso-deep: #1D1410;
+  --gold: #C9A96E;
+  --gold-light: #E8D5A8;
+  --ivory: #FAF8F5;
+  --linen: #F5F0EB;
+  --paper: #FFFFFF;
+  --line: #E1D8D0;
+  --ink: #2D1F1A;
+  --text: #333333;
+  --muted: #665954;
+  --wrap: 1200px;
+  --header-h: 82px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;color:var(--text);background:var(--ivory);line-height:1.75;word-break:keep-all;overflow-wrap:anywhere;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;letter-spacing:-0.025em;color:var(--espresso)}
+section[id]{scroll-margin-top:86px}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+.serif{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500}
+.skip{position:absolute;left:-999px;top:0;background:var(--espresso);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+
+/* ── Transparent-to-Ivory Luxury Header ── */
+.hs-header{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--header-h);background:rgba(250,248,245,.96);border-bottom:1px solid var(--line);transition:.25s}
+.is-home .hs-header{background:transparent;border-bottom-color:rgba(255,255,255,.16)}
+.is-home .hs-header.is-scrolled{background:rgba(250,248,245,.97);border-bottom-color:var(--line);box-shadow:0 4px 18px rgba(45,31,26,.06)}
+.hs-header-in{width:min(1320px,100% - 48px);height:100%;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.hs-logo img{height:34px;width:auto}
+.hs-logo .logo-w{display:none}
+.is-home .hs-header:not(.is-scrolled) .hs-logo .logo-d{display:none}
+.is-home .hs-header:not(.is-scrolled) .hs-logo .logo-w{display:block}
+
+.hs-nav{display:flex;align-items:center;gap:6px;height:100%}
+.hs-nav-item{position:relative;height:100%;display:flex;align-items:center}
+.hs-nav-link{padding:0 18px;font-size:16px;font-weight:600;color:var(--espresso);white-space:nowrap}
+.is-home .hs-header:not(.is-scrolled) .hs-nav-link{color:#fff}
+.hs-nav-item:hover .hs-nav-link{color:var(--gold)}
+.hs-sub{position:absolute;left:50%;top:100%;transform:translateX(-50%);min-width:210px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;box-shadow:0 16px 36px rgba(45,31,26,.14);opacity:0;visibility:hidden;transition:.16s}
+.hs-nav-item:hover .hs-sub,.hs-nav-item:focus-within .hs-sub{opacity:1;visibility:visible}
+.hs-sub a{display:block;padding:8px 14px;border-radius:6px;font-size:15px;color:var(--text);white-space:nowrap}
+.hs-sub a:hover,.hs-sub a[aria-current="page"]{background:var(--linen);color:var(--espresso);font-weight:700}
+
+.hs-head-right{display:flex;align-items:center;gap:12px}
+.hs-tel{font-size:16px;font-weight:700;color:var(--espresso);white-space:nowrap}
+.is-home .hs-header:not(.is-scrolled) .hs-tel{color:#fff}
+.hs-book{padding:9px 20px;border-radius:6px;background:var(--gold);color:var(--espresso);font-weight:800;font-size:14.5px}
+.hs-book:hover{background:var(--gold-light)}
+.hs-menu-btn{display:none;width:44px;height:44px;border-radius:8px;border:1px solid currentColor;background:transparent;color:var(--espresso);cursor:pointer;place-content:center;gap:4px}
+.is-home .hs-header:not(.is-scrolled) .hs-menu-btn{color:#fff}
+.hs-menu-btn span{display:block;width:18px;height:2px;background:currentColor}
+
+/* Mobile Drawer */
+.hs-drawer{position:fixed;inset:0;z-index:95;background:rgba(29,20,16,.97);color:#fff;overflow-y:auto;padding:24px 0 64px}
+.hs-drawer[hidden]{display:none}
+.hs-drawer-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.15)}
+.hs-drawer-close{width:44px;height:44px;border-radius:8px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.hs-drawer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:26px;padding:28px 0}
+.hs-drawer-grid h3{color:var(--gold);font-size:16px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.15)}
+.hs-drawer-grid ul{list-style:none;margin:0;padding:0}
+.hs-drawer-grid li{margin:8px 0;font-size:15.5px;color:#e7e0da}
+
+/* ── S01: 100svh Full-Bleed 3-Slide Luxury Hero ── */
+.hs-hero{position:relative;min-height:92svh;display:flex;align-items:center;background:var(--espresso-deep);color:#fff;overflow:hidden}
+.hs-slide{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;transition:opacity .8s ease}
+.hs-slide.is-active{opacity:1}
+.hs-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(29,20,16,.80) 0%,rgba(45,31,26,.54) 55%,rgba(29,20,16,.76) 100%)}
+.hs-hero-in{position:relative;z-index:2;width:min(var(--wrap),100% - 48px);margin-inline:auto;padding:calc(var(--header-h) + 40px) 0 80px}
+.hs-tagline{font-size:clamp(24px,2.2vw,32px);color:var(--gold-light);margin:0 0 16px;letter-spacing:.04em}
+.hs-hero h1{color:#fff;font-size:clamp(38px,4.6vw,62px);font-weight:600;line-height:1.22;letter-spacing:-0.035em;max-width:820px;margin-bottom:22px}
+.hs-hero-sub{font-size:clamp(17px,1.5vw,21px);color:rgba(255,255,255,.9);max-width:640px;margin:0 0 36px;line-height:1.75}
+.hs-hero-btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 28px;border-radius:8px;font-size:16px;font-weight:700;border:1.5px solid transparent;cursor:pointer;transition:.18s}
+.btn-gold{background:var(--gold);color:var(--espresso)}
+.btn-gold:hover{background:var(--gold-light)}
+.btn-white-line{border-color:rgba(255,255,255,.65);color:#fff;background:rgba(255,255,255,.08)}
+.btn-white-line:hover{background:#fff;color:var(--espresso)}
+.btn-mocha{background:var(--mocha-dark);color:#fff}
+.btn-mocha:hover{background:var(--espresso)}
+.btn-line{border-color:var(--mocha);color:var(--mocha-dark);background:#fff}
+.btn-line:hover{background:var(--mocha-dark);color:#fff}
+
+/* Bottom center 3-dot + pause control */
+.hs-hero-ctrl{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:14px}
+.hs-hero-dots{display:flex;gap:10px}
+.hs-hero-dots button{width:11px;height:11px;border-radius:50%;border:1.5px solid rgba(255,255,255,.8);background:transparent;cursor:pointer;padding:0}
+.hs-hero-dots button[aria-selected="true"]{background:var(--gold);border-color:var(--gold)}
+.hs-pause-btn{background:rgba(29,20,16,.55);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:4px 12px;font-size:12.5px;cursor:pointer}
+
+/* Separate Hours Strip directly below Hero */
+.hs-hours-strip{background:var(--espresso);color:#EDE5DC;padding:18px 0;border-bottom:1px solid rgba(201,169,110,.25)}
+.hs-hours-strip-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;font-size:15px}
+.hs-status-live{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#fff}
+.hs-status-live .dot{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.hs-status-live.is-open .dot{background:#6ee7b7}
+.hs-hours-strip strong{color:var(--gold-light)}
+
+/* ── S02: 8-Item Quick Symptom Strip with Custom Medical SVG Icons ── */
+.hs-quicknav{background:#fff;border-bottom:1px solid var(--line);padding:34px 0}
+.hs-qn-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}
+.hs-qn-item{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 8px;border-radius:14px;text-align:center;font-size:14.5px;font-weight:700;color:var(--espresso);background:var(--ivory);border:1px solid var(--line);transition:.2s}
+.hs-qn-item:hover{border-color:var(--gold);background:#fff;transform:translateY(-3px);box-shadow:0 12px 24px rgba(45,31,26,.09)}
+.hs-qn-icon{width:64px;height:64px;border-radius:50%;background:var(--linen);border:1.5px solid rgba(201,169,110,.6);display:grid;place-items:center;color:var(--mocha-dark);transition:.2s}
+.hs-qn-icon svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hs-qn-item:hover .hs-qn-icon{background:var(--mocha-dark);color:var(--gold-light);border-color:var(--mocha-dark)}
+
+/* ── Centered Section Heading with Gold Line & Keyword Highlight ── */
+.hs-sec{padding:118px 0}
+.hs-sec-linen{background:var(--linen)}
+.hs-sec-white{background:#fff}
+.hs-head{text-align:center;max-width:780px;margin:0 auto 56px}
+.hs-head::before{content:"";display:block;width:42px;height:2px;background:var(--gold);margin:0 auto 16px}
+.hs-head h2{font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1.3;letter-spacing:-0.035em;margin-bottom:14px}
+.hs-head h2 em{font-style:normal;color:var(--mocha)}
+.hs-head p{margin:0;color:var(--muted);font-size:17.5px}
+
+/* ── S03: Editorial Slogan + 5,000건 Statement Band ── */
+.hs-quote-band{background:var(--espresso-deep);color:#F3ECE4;padding:104px 0;text-align:center}
+.hs-quote-band .serif{font-size:clamp(22px,2vw,28px);color:var(--gold);margin-bottom:12px}
+.hs-quote-slogan{display:inline-block;padding:8px 20px;border:1px solid rgba(201,169,110,.45);border-radius:999px;font-size:15px;font-weight:700;color:var(--gold-light);margin-bottom:20px;background:rgba(201,169,110,.1)}
+.hs-quote-band h2{color:#fff;font-size:clamp(32px,4vw,48px);font-weight:700;line-height:1.32;letter-spacing:-0.035em;margin-bottom:20px}
+.hs-quote-band p{margin:0 auto;max-width:680px;color:#CFC4BA;font-size:18.5px;line-height:1.8}
+
+/* ── S04: Asymmetric Doctor Showcase ── */
+.hs-doc-grid{display:grid;grid-template-columns:420px 1fr;gap:56px;align-items:start}
+.hs-doc-frame{position:relative}
+.hs-doc-frame img{width:100%;border-radius:12px;box-shadow:0 18px 40px rgba(45,31,26,.14)}
+.hs-doc-slogan{display:inline-block;padding:7px 14px;border-left:3px solid var(--gold);background:var(--linen);font-size:15px;font-weight:800;color:var(--mocha-dark);margin-bottom:16px}
+.hs-doc-text h3{font-size:clamp(26px,2.6vw,34px);font-weight:800;line-height:1.34;margin-bottom:18px}
+.hs-doc-text p{margin:0 0 16px;color:var(--text)}
+.hs-bio-list{list-style:none;padding:0;margin:20px 0;display:grid;gap:6px;font-size:15.5px}
+.hs-bio-list li{padding-left:16px;position:relative}
+.hs-bio-list li::before{content:"·";position:absolute;left:0;color:var(--gold);font-weight:900}
+.hs-bio-more summary{cursor:pointer;font-weight:700;color:var(--mocha-dark);margin:12px 0;font-size:15.5px}
+.hs-referral-note{margin-top:20px;padding:14px 18px;background:var(--linen);border-left:3px solid var(--gold);font-size:15px;color:var(--muted)}
+
+/* ── S05: 6-Condition Photo-Gradient Tile Grid ── */
+.hs-cond-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.hs-cond-tile{position:relative;border-radius:14px;overflow:hidden;min-height:270px;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;color:#fff;background:var(--mocha-dark) center/cover no-repeat;box-shadow:0 10px 26px rgba(45,31,26,.1);transition:transform .22s}
+.hs-cond-tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(45,31,26,.22) 0%,rgba(45,31,26,.88) 78%);z-index:0}
+.hs-cond-tile:hover{transform:translateY(-4px)}
+.hs-cond-tile > *{position:relative;z-index:1}
+.hs-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.hs-tags span{background:rgba(255,255,255,.92);color:var(--espresso);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.hs-cond-tile h3{color:#fff;font-size:24px;font-weight:800;margin-bottom:10px}
+.hs-cond-tile p{margin:0 0 12px;font-size:14.5px;color:rgba(255,255,255,.86)}
+.hs-cond-tile .go{font-size:14px;font-weight:700;color:var(--gold-light)}
+
+/* ── S06: Non-Surgical 3 Cards + 5-Step Process (with SVG Icons) ── */
+.hs-treat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.hs-treat-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(45,31,26,.06);transition:transform .2s,border-color .2s}
+.hs-treat-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.hs-treat-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.hs-treat-ico{width:54px;height:54px;border-radius:14px;background:var(--linen);border:1px solid rgba(201,169,110,.5);display:grid;place-items:center;color:var(--mocha-dark)}
+.hs-treat-ico svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hs-treat-card h3{font-size:22px;font-weight:800;margin:4px 0 12px}
+.hs-treat-card p{margin:0 0 14px;font-size:15.5px;color:var(--muted)}
+.hs-treat-card details{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.hs-treat-card summary{cursor:pointer;font-weight:700;color:var(--mocha-dark)}
+
+.hs-proc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:44px}
+.hs-proc-step{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:22px 18px}
+.hs-proc-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.hs-proc-no{font-family:"Cormorant Garamond",Georgia,serif;font-size:38px;font-weight:700;color:var(--gold);line-height:1}
+.hs-proc-ico{width:38px;height:38px;border-radius:10px;background:var(--linen);display:grid;place-items:center;color:var(--mocha-dark)}
+.hs-proc-ico svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hs-proc-step h3{font-size:19px;font-weight:800;margin:0 0 8px}
+.hs-proc-step p{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
+
+/* ── S07: Mocha Left Panel + White Product Stage Equipment Showcase ── */
+.hs-eq-box{display:grid;grid-template-columns:380px 1fr;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 36px rgba(45,31,26,.09)}
+.hs-eq-left{background:var(--mocha-dark);color:#fff;padding:42px 36px;display:flex;flex-direction:column;justify-content:space-between}
+.hs-eq-cnt{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;color:var(--gold-light)}
+.hs-eq-left h3{color:#fff;font-size:34px;font-weight:800;margin:12px 0 16px}
+.hs-eq-left p{margin:0;color:#E6DDD6;font-size:15.5px;line-height:1.75}
+.hs-eq-right{background:#fff;padding:40px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.hs-eq-right img{max-height:310px;width:auto;object-fit:contain;margin-bottom:24px}
+.hs-eq-ctrl{display:flex;align-items:center;gap:14px}
+.hs-eq-ctrl button.arr{background:none;border:0;font-size:28px;color:var(--mocha-dark);cursor:pointer;padding:4px 10px}
+.hs-eq-dots{display:flex;gap:8px}
+.hs-eq-dots button{width:9px;height:9px;border-radius:50%;border:0;background:#D6CBC1;cursor:pointer;padding:0}
+.hs-eq-dots button[aria-selected="true"]{background:var(--mocha-dark);transform:scale(1.25)}
+
+/* ── S08: Center-Mode Facility Carousel ── */
+.hs-fac-stage{display:grid;grid-template-columns:1fr 2.8fr 1fr;gap:18px;align-items:center}
+.hs-fac-peek{border-radius:12px;overflow:hidden;opacity:.48;cursor:pointer;aspect-ratio:16/10}
+.hs-fac-peek img,.hs-fac-main img{width:100%;height:100%;object-fit:cover}
+.hs-fac-main{border-radius:14px;overflow:hidden;box-shadow:0 18px 42px rgba(45,31,26,.16);aspect-ratio:16/10;position:relative}
+.hs-fac-cap{position:absolute;left:0;right:0;bottom:0;padding:18px 24px;background:linear-gradient(180deg,transparent,rgba(29,20,16,.84));color:#fff;display:flex;justify-content:space-between;align-items:flex-end}
+.hs-fac-cap strong{font-size:18px;display:block}
+.hs-fac-cap span{font-size:14px;color:var(--gold-light)}
+
+/* ── S09: 다크 에스프레소 "원장이 직접 설명합니다" YouTube 섹션 ── */
+.ad-video-sec{background:#3D2B1F;color:#D4C5B5;padding:118px 0}
+.ad-video-head{text-align:center;max-width:740px;margin:0 auto 54px}
+.ad-video-label{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.ad-video-head h2{color:#fff;font-size:clamp(32px,3.8vw,46px);font-weight:800;letter-spacing:-0.035em;margin-bottom:14px}
+.ad-video-head h2 span{color:var(--gold-light)}
+.ad-video-head p{margin:0;color:#D4C5B5;font-size:17.5px}
+.ad-video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ad-video-card{background:rgba(255,255,255,.06);border:1px solid rgba(201,169,110,.22);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.ad-video-card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.ad-video-thumb{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;display:block;cursor:pointer}
+.ad-video-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.ad-video-card:hover .ad-video-thumb img{transform:scale(1.04)}
+.ad-play-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:38px;border-radius:10px;background:rgba(230,20,20,.88);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.38)}
+.ad-play-btn::after{content:"";border-style:solid;border-width:7px 0 7px 13px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.ad-video-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.ad-video-body h3{color:#fff;font-size:20px;font-weight:800;line-height:1.4;margin-bottom:10px}
+.ad-video-body p{margin:0 0 16px;color:#D4C5B5;font-size:14.5px;line-height:1.68}
+.ad-video-link{margin-top:auto;font-size:14px;font-weight:700;color:var(--gold-light)}
+
+/* ── S10: 2-Column Borderless Editorial Visit Section ── */
+.hs-visit-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.hs-visit-block{padding:22px 0;border-top:1px solid var(--line)}
+.hs-visit-block:first-child{border-top:2px solid var(--espresso);padding-top:24px}
+.hs-visit-tel-label{font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;color:var(--mocha);display:block}
+.hs-visit-tel{font-size:clamp(34px,3.4vw,42px);font-weight:800;color:var(--mocha-dark);letter-spacing:-0.02em;display:inline-block;margin:4px 0 12px}
+.hs-visit-row{display:flex;align-items:flex-start;gap:12px;margin:8px 0;font-size:15.5px}
+.hs-visit-row b{min-width:96px;color:var(--espresso);display:inline-flex;align-items:center;gap:6px}
+.hs-visit-row svg{width:17px;height:17px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.faq-item summary{cursor:pointer;padding:18px 22px;font-weight:700;color:var(--espresso);list-style:none;display:flex;justify-content:space-between;align-items:center}
+.faq-item summary::after{content:"+";font-size:20px;color:var(--gold)}
+.faq-item[open] summary::after{content:"−"}
+.faq-item .faq-a{padding:0 22px 18px;color:var(--muted)}
+
+/* ── S11: Doctor Column (Naver Blog hsneurosurgery) ── */
+.hs-col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.hs-col-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 24px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.hs-col-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(45,31,26,.1);border-color:var(--gold)}
+.hs-col-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.hs-col-tag{display:inline-block;padding:4px 11px;border-radius:999px;background:var(--linen);border:1px solid rgba(201,169,110,.45);color:var(--mocha-dark);font-size:12px;font-weight:700}
+.hs-col-date{font-size:12.5px;color:#8C7C76;font-weight:600}
+.hs-col-card h3{font-size:18.5px;font-weight:800;line-height:1.45;color:var(--espresso);margin:0 0 12px;letter-spacing:-0.025em}
+.hs-col-card p{margin:0 0 18px;font-size:14.5px;color:var(--muted);line-height:1.72}
+.hs-col-go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--mocha-dark)}
+.hs-col-go .nb-dot{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;background:#03C75A;color:#fff;font-size:10.5px;font-weight:900;line-height:1}
+
+/* ── Brand Closing Slogan Strip + Compact Mocha Footer ── */
+.hs-ft-slogan{background:var(--espresso);color:#F3ECE4;padding:38px 0;border-top:3px solid var(--gold)}
+.hs-ft-slogan-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.hs-ft-slogan strong{font-size:clamp(22px,2.6vw,32px);color:#fff;font-weight:800;letter-spacing:-0.03em;display:block}
+.hs-ft-slogan span{font-size:15px;color:var(--gold-light)}
+.hs-footer{background:var(--mocha-dark);color:#E8DFD7;padding:44px 0 36px;font-size:14px;line-height:1.75}
+.hs-ft-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.16)}
+.hs-ft-top img{height:32px;width:auto}
+.hs-ft-links{display:flex;flex-wrap:wrap;gap:10px 18px}
+.hs-ft-links a{color:#fff;font-weight:600}
+.hs-ft-info{margin:18px 0 10px;color:#DDD2C8}
+.hs-ft-copy{margin:0;font-size:13px;opacity:.75}
+
+/* Right Warm Mocha Brand Capsule Floating Quick Banner */
+.hs-quick{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;background:var(--mocha);border-top:8px solid var(--mocha-dark);border-radius:14px;overflow:hidden;box-shadow:0 14px 32px rgba(45,31,26,.26);width:84px}
+.hs-qbtn{width:84px;padding:14px 6px 13px;background:transparent;color:#fff;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;font-size:12.5px;font-weight:700;letter-spacing:-0.02em;white-space:nowrap;cursor:pointer;text-align:center;line-height:1.2;font-family:inherit;transition:background .16s}
+.hs-qbtn svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hs-qbtn svg.ico-brand{width:26px;height:26px}
+.hs-qbtn.is-gold{background:#896F6A;color:#fff}
+.hs-qbtn:hover{background:#66504B;color:#fff}
+.hs-qbtn.is-gold:hover{background:#977B76;color:#fff}
+.hs-qbtn.is-top{border-top:1px solid rgba(255,255,255,.26);padding:13px 6px 15px;gap:3px;font-size:13px;font-weight:900;letter-spacing:.04em}
+.hs-qbtn.is-top svg{width:20px;height:16px;stroke-width:2.6}
+
+/* Subpages */
+.hs-subhero{padding:calc(var(--header-h) + 56px) 0 48px;background:var(--mocha-dark);color:#fff;text-align:center}
+.hs-subhero .serif{color:var(--gold-light);font-size:18px;margin-bottom:6px}
+.hs-subhero h1{color:#fff;font-size:clamp(26px,3.2vw,38px);font-weight:700}
+.hs-crumbs{background:var(--linen);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.hs-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:12px 0}
+.hs-crumbs li+li::before{content:"›";margin-right:8px}
+.hs-page{padding:48px 0 80px;max-width:920px}
+.hs-page-wide{padding:48px 0 80px}
+.answer-box{background:var(--linen);border-left:4px solid var(--gold);padding:22px 26px;margin:0 0 32px;border-radius:0 12px 12px 0}
+.answer-box h2{font-size:14px;color:var(--mocha-dark);margin-bottom:8px;letter-spacing:.08em}
+.answer-box p{margin:0;font-size:17px;color:var(--espresso);font-weight:500}
+.prose section{margin:32px 0}
+.prose h2{font-size:22px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.prose ul{padding-left:22px}
+.table-wrap{overflow-x:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:15.5px}
+th,td{padding:13px 15px;border-bottom:1px solid var(--line);text-align:left}
+thead th{background:var(--mocha-dark);color:#fff}
+tbody th{background:var(--linen);color:var(--espresso);width:26%}
+tr.is-today td,tr.is-today th{background:#FFF6E5;font-weight:700}
+tr.is-closed td{color:#a83232;font-weight:700}
+
+/* Fees UI */
+.fees-toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin:20px 0 16px}
+.fees-search{display:flex;border:1.5px solid var(--mocha);border-radius:8px;padding:10px 16px;background:#fff;flex:1;min-width:240px;max-width:440px}
+.fees-search input{border:0;outline:0;width:100%;font-size:16px;font-family:inherit}
+.fees-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.fees-tabs button{border:1px solid var(--line);background:#fff;color:var(--text);padding:8px 16px;border-radius:8px;font-size:14.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.fees-tabs button[aria-pressed="true"]{background:var(--mocha-dark);color:#fff;border-color:var(--mocha-dark)}
+.fee-group[hidden],.fee-row[hidden]{display:none}
+.fee-amount{font-weight:700;color:var(--mocha-dark);white-space:nowrap}
+
+.hs-mob-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:55;background:#fff;border-top:1px solid var(--line);height:64px;grid-template-columns:repeat(4,1fr)}
+.hs-mob-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11.5px;font-weight:700;color:var(--espresso)}
+.hs-mob-bar a svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hs-mob-bar a svg.ico-brand{width:21px;height:21px;stroke:none;fill:none}
+.hs-mob-bar a.is-main{background:var(--mocha-dark);color:#fff}
+
+@media(max-width:1120px){
+  .hs-nav,.hs-tel,.hs-quick{display:none}
+  .hs-menu-btn{display:grid}
+  .hs-qn-grid{grid-template-columns:repeat(4,1fr)}
+  .hs-doc-grid,.hs-eq-box,.hs-visit-grid{grid-template-columns:1fr}
+  .hs-cond-grid,.hs-treat-grid,.ad-video-grid,.hs-col-grid{grid-template-columns:repeat(2,1fr)}
+  .hs-proc-grid{grid-template-columns:repeat(2,1fr)}
+  .hs-fac-stage{grid-template-columns:1fr}
+  .hs-fac-peek{display:none}
+}
+@media(max-width:720px){
+  .wrap{width:calc(100% - 32px)}
+  .hs-qn-grid{grid-template-columns:repeat(2,1fr)}
+  .hs-cond-grid,.hs-treat-grid,.hs-proc-grid,.ad-video-grid,.hs-col-grid{grid-template-columns:1fr}
+  .hs-sec,.ad-video-sec{padding:64px 0}
+  .hs-mob-bar{display:grid}
+  body{padding-bottom:62px}
+}
+@media print{.hs-header,.hs-quick,.hs-mob-bar,.fees-toolbar,.fees-tabs{display:none!important}}

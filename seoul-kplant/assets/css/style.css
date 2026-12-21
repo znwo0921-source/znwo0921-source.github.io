@@ -1,0 +1,350 @@
+/* 서울케이플란트치과의원 — 공식 브랜드 네이비(#002063)·스카이(#6F9BD6) 에디토리얼 디자인 */
+:root {
+  --primary: #2B5FA8;
+  --primary-deep: #002063;
+  --kplant-navy: #002063;
+  --sky-accent: #6F9BD6;
+  --sky-band: #E9EFF8;
+  --sky-hero: #F2F6FC;
+  --sky-soft: #F7FAFE;
+  --teal-accent: #2B5FA8;
+  --ink: #17191D;
+  --text: #1C1C1C;
+  --muted: #586271;
+  --line: rgba(0, 32, 99, .15);
+  --line-soft: #E4ECF6;
+  --paper: #FFFFFF;
+  --footer-bg: #1B2434;
+  --radius-xl: 28px;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --wrap: 1200px;
+  --header-h: 80px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--text);background:#fff;line-height:1.78;word-break:keep-all;overflow-wrap:anywhere;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;letter-spacing:-0.025em;color:var(--ink)}
+.wrap{width:min(var(--wrap),100% - 64px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.skip{position:absolute;left:-999px;top:0;background:var(--primary-deep);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+.kicker{margin:0 0 12px;font-size:14px;font-weight:700;color:var(--primary);letter-spacing:.04em}
+
+/* ── Sticky Crisp White Header ── */
+.bnf-header{position:sticky;top:0;z-index:60;height:var(--header-h);background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(15,23,42,.06)}
+.bnf-header-in{width:min(1366px,100% - 48px);height:100%;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.bnf-logo{display:inline-flex;align-items:center;gap:10px;flex:none}
+.bnf-logo img{height:34px;width:auto;max-width:196px;object-fit:contain}
+.bnf-nav{display:flex;align-items:center;gap:6px;height:100%}
+.bnf-nav-item{position:relative;height:100%;display:flex;align-items:center}
+.bnf-nav-link{padding:0 16px;font-size:15.5px;font-weight:600;color:var(--ink);transition:color .16s;white-space:nowrap}
+.bnf-nav-item:hover .bnf-nav-link,.bnf-nav-item:focus-within .bnf-nav-link{color:var(--primary)}
+.bnf-submenu{position:absolute;left:50%;top:calc(100% - 6px);transform:translate(-50%,8px);min-width:210px;background:#fff;border:1px solid var(--line-soft);border-radius:16px;padding:10px;box-shadow:0 18px 42px rgba(7,29,69,.12);opacity:0;visibility:hidden;pointer-events:none;transition:.18s}
+.bnf-nav-item:hover .bnf-submenu,.bnf-nav-item:focus-within .bnf-submenu{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}
+.bnf-submenu a{display:block;padding:8px 14px;border-radius:10px;font-size:14.5px;color:#334155;white-space:nowrap}
+.bnf-submenu a:hover,.bnf-submenu a[aria-current="page"]{background:var(--sky-hero);color:var(--primary-deep);font-weight:700}
+
+.bnf-head-right{display:flex;align-items:center;gap:10px;flex:none}
+.bnf-status-pill{display:inline-flex;align-items:center;gap:7px;padding:6px 13px;border-radius:999px;background:#F4F6F9;font-size:13px;font-weight:600;color:#334155;white-space:nowrap}
+.bnf-status-pill .dot{width:7px;height:7px;border-radius:50%;background:#94a3b8}
+.bnf-status-pill.is-open{background:#ECFDF5;color:#065F46}
+.bnf-status-pill.is-open .dot{background:#10B981;box-shadow:0 0 0 3px rgba(16,185,129,.22)}
+.bnf-book-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;background:var(--primary-deep);color:#fff;font-size:14px;font-weight:700;transition:.18s}
+.bnf-book-btn:hover{background:var(--primary)}
+.bnf-menu-btn{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line-soft);background:#fff;cursor:pointer;place-content:center;gap:4px;padding:0}
+.bnf-menu-btn span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px}
+
+/* Mobile Sitemap Drawer */
+.bnf-drawer{position:fixed;inset:0;z-index:90;background:rgba(7,29,69,.96);color:#fff;overflow-y:auto;padding:24px 0 64px}
+.bnf-drawer[hidden]{display:none}
+.bnf-drawer-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.14)}
+.bnf-drawer-close{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.bnf-drawer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:26px;padding:28px 0}
+.bnf-drawer-grid h3{color:#89b4eb;font-size:16px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.14)}
+.bnf-drawer-grid ul{list-style:none;margin:0;padding:0}
+.bnf-drawer-grid li{margin:7px 0}
+.bnf-drawer-grid a{color:#e2e8f0;font-size:14.5px}
+
+/* ── S01: Framed 28px Rounded Hero Card ── */
+.bnf-s01-hero{padding:12px 36px 0;background:#fff}
+.bnf-s01-card{position:relative;max-width:1366px;margin-inline:auto;min-height:min(82vh,740px);border-radius:var(--radius-xl);overflow:hidden;background:var(--primary-deep);display:flex;align-items:center}
+.bnf-slide{position:absolute;inset:0;opacity:0;transition:opacity .7s ease;background:center/cover no-repeat}
+.bnf-slide.is-active{opacity:1}
+.bnf-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(0,32,99,.84) 0%,rgba(0,32,99,.56) 54%,rgba(0,32,99,.24) 100%)}
+.bnf-s01-inner{position:relative;z-index:2;width:min(var(--wrap),100% - 64px);margin-inline:auto;padding:72px 0 96px;color:#fff}
+.bnf-s01-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;background:rgba(111,155,214,.24);border:1px solid rgba(111,155,214,.55);backdrop-filter:blur(8px);font-size:13.5px;font-weight:700;margin-bottom:20px;color:#EAF2FF}
+.bnf-s01-inner h1{color:#fff;font-size:clamp(36px,4.6vw,64px);font-weight:800;line-height:1.22;letter-spacing:-0.035em;max-width:860px;margin-bottom:22px}
+.bnf-s01-lead{font-size:clamp(17px,1.45vw,21px);line-height:1.75;color:rgba(255,255,255,.92);max-width:660px;margin:0 0 34px}
+.bnf-s01-btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;border-radius:999px;font-size:15px;font-weight:700;border:1.5px solid transparent;cursor:pointer;transition:.18s}
+.btn-white{background:#fff;color:var(--primary-deep)}
+.btn-white:hover{background:var(--sky-hero)}
+.btn-glass{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45);backdrop-filter:blur(6px)}
+.btn-glass:hover{background:rgba(255,255,255,.24)}
+.btn-dark{background:var(--primary-deep);color:#fff}
+.btn-dark:hover{background:var(--primary)}
+.btn-outline{background:#fff;color:var(--primary-deep);border-color:var(--line)}
+.btn-outline:hover{border-color:var(--primary);background:var(--sky-hero)}
+
+.bnf-hero-ctrl{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:3;width:min(var(--wrap),100% - 64px);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.bnf-hero-pills{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.16);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.26);padding:8px 16px;border-radius:999px;color:#fff;font-size:13.5px;font-weight:600}
+.bnf-hero-pills button{background:none;border:0;color:#fff;font-size:17px;cursor:pointer;padding:0 6px;line-height:1}
+.bnf-hero-hours{display:flex;flex-wrap:wrap;gap:14px;background:rgba(255,255,255,.94);color:var(--primary-deep);padding:10px 20px;border-radius:999px;font-size:13.5px;font-weight:600;box-shadow:0 8px 24px rgba(0,32,99,.16)}
+.bnf-hero-hours span b{color:var(--primary);margin-right:4px}
+
+/* ── Brand Slogan Repeat Strip ── */
+.bnf-slogan-band{background:var(--primary-deep);color:#fff;padding:42px 0;margin-top:28px}
+.bnf-slogan-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 36px}
+.bnf-slogan-eyebrow{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.18em;color:var(--sky-accent);margin-bottom:6px}
+.bnf-slogan-main{font-size:clamp(24px,2.8vw,36px);font-weight:800;color:#fff;letter-spacing:-0.03em;margin:0;line-height:1.3}
+.bnf-slogan-sub{margin:6px 0 0;color:#CBDDF6;font-size:15.5px}
+.bnf-slogan-closing{background:linear-gradient(120deg,#002063 0%,#0F2D5E 65%,#1D478B 100%);color:#fff;padding:56px 0;text-align:center}
+.bnf-slogan-closing h2{color:#fff;font-size:clamp(28px,3.4vw,44px);font-weight:800;letter-spacing:-0.035em;margin:8px 0 12px}
+.bnf-slogan-closing p{color:#D5E2F5;font-size:17px;margin:0 0 26px}
+
+/* ── S02: Doctors Editorial Open Stage (University Emblem Watermark + Transparent Cutout) ── */
+.bnf-sec{padding:120px 0;background:#fff}
+.bnf-s02-center{text-align:center;max-width:680px;margin:0 auto 64px}
+.bnf-s02-center h2{font-size:clamp(34px,3.8vw,50px);line-height:1.28;letter-spacing:-0.035em;font-weight:800;color:var(--primary);margin-bottom:18px}
+.bnf-s02-center p{margin:0 0 28px;color:var(--ink);font-size:18px;font-weight:600;line-height:1.7}
+.bnf-s02-pill{display:inline-flex;align-items:center;gap:10px;padding:12px 30px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font-size:15.5px;font-weight:700;transition:.18s}
+.bnf-s02-pill:hover{background:var(--primary-deep);border-color:var(--primary-deep);color:#fff}
+
+.bnf-doc-stage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;align-items:end}
+.bnf-doc-open{display:flex;flex-direction:column;align-items:center;text-align:center;transition:transform .22s}
+.bnf-doc-open:hover{transform:translateY(-6px)}
+.bnf-doc-visual{position:relative;width:100%;max-width:340px;height:350px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:22px}
+.bnf-doc-seal{position:absolute;top:16px;left:50%;transform:translateX(-50%);width:248px;height:248px;z-index:0;pointer-events:none;opacity:.085}
+.bnf-doc-visual img{position:relative;z-index:1;max-height:312px;width:auto;max-width:100%;object-fit:contain;object-position:bottom center;filter:drop-shadow(0 10px 18px rgba(0,32,99,.07))}
+.bnf-doc-open h3{font-size:clamp(24px,2.2vw,30px);font-weight:800;color:var(--ink);margin-bottom:8px;letter-spacing:-0.03em}
+.bnf-doc-open .sub{margin:0;font-size:15.5px;font-weight:600;color:var(--muted)}
+.bnf-doc-open:hover h3{color:var(--primary-deep)}
+
+/* Subpage Doctor Cards */
+.bnf-doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.bnf-doc-card{display:flex;flex-direction:column;background:#F8FAFC;border-radius:var(--radius-lg);overflow:hidden;border:1px solid #EEF2F7;transition:transform .22s,box-shadow .22s}
+.bnf-doc-card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(0,32,99,.1)}
+.bnf-doc-photo{position:relative;aspect-ratio:4/4.3;overflow:hidden;background:#fff;display:flex;align-items:flex-end;justify-content:center;padding-top:16px}
+.bnf-doc-photo img{max-height:100%;width:auto;object-fit:contain;object-position:bottom center;transition:transform .35s}
+.bnf-doc-card:hover .bnf-doc-photo img{transform:scale(1.03)}
+.bnf-doc-body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+.bnf-doc-spec{display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;color:var(--primary);background:#fff;border:1px solid var(--line);padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.bnf-doc-body h3{font-size:26px;font-weight:800;margin-bottom:10px}
+.bnf-doc-body ul{margin:10px 0 18px;padding-left:18px;color:var(--muted);font-size:14.5px}
+.bnf-doc-body li{margin:4px 0}
+.bnf-doc-more{margin-top:auto;font-size:14.5px;font-weight:700;color:var(--primary-deep);display:inline-flex;align-items:center;gap:6px}
+
+/* Sincere About Greeting Styling */
+.about-slogan-hero{background:linear-gradient(120deg,#002063 0%,#163D7A 100%);color:#fff;border-radius:22px;padding:38px 40px;margin:0 0 36px}
+.about-slogan-hero span{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.14em;color:#9AC0EE;margin-bottom:10px}
+.about-slogan-hero h2{color:#fff!important;border:0!important;padding:0!important;margin:0 0 12px!important;font-size:clamp(26px,3vw,36px)!important;line-height:1.3}
+.about-slogan-hero p{margin:0;color:#DCE8F9;font-size:16.5px;line-height:1.75}
+.about-letter{background:#FAFBFD;border:1px solid var(--line-soft);border-radius:20px;padding:34px 36px;margin:28px 0;font-size:17px;line-height:1.9;color:#242A33}
+.about-letter p{margin:0 0 18px}
+.about-letter p:last-child{margin-bottom:0}
+.about-letter .sig{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-soft);font-weight:800;color:var(--primary-deep);font-size:16.5px}
+.about-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+.about-pillar{background:#fff;border:1px solid var(--line-soft);border-top:3px solid var(--primary);border-radius:14px;padding:24px 22px}
+.about-pillar strong{display:block;font-size:18px;color:var(--primary-deep);margin-bottom:8px}
+.about-pillar p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.7}
+
+/* ── S04: Access & Convenience Bento ── */
+.bnf-s04{padding:96px 0;background:#fff;border-top:1px solid #F1F5F9}
+.bnf-s04-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.bnf-s04-top h2{font-size:clamp(32px,3.6vw,48px);line-height:1.28;letter-spacing:-0.035em;font-weight:800}
+.bnf-access-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:32px}
+.bnf-access-card{padding:40px 34px;border-radius:var(--radius-lg);background:#F7FAFC;border:1px solid #E6EEF6;display:flex;flex-direction:column;justify-content:space-between;min-height:260px;transition:.2s}
+.bnf-access-card:hover{background:var(--sky-hero);border-color:var(--line)}
+.bnf-access-label{font-size:14.5px;font-weight:800;color:var(--primary)}
+.bnf-access-big{font-size:clamp(30px,2.8vw,40px);font-weight:800;color:var(--primary-deep);line-height:1.24;letter-spacing:-0.03em;margin:16px 0 12px}
+.bnf-access-sub{margin:0;color:var(--muted);font-size:15px}
+
+/* ── S05: Private Space Interactive Showcase ── */
+.bnf-s05{padding:96px 0 112px;background:#fff}
+.bnf-space-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 28px}
+.bnf-space-tabs button{padding:10px 18px;border-radius:999px;border:1px solid var(--line-soft);background:#fff;color:var(--muted);font-size:14.5px;font-weight:600;cursor:pointer;transition:.16s;font-family:inherit}
+.bnf-space-tabs button[aria-selected="true"]{background:var(--primary-deep);color:#fff;border-color:var(--primary-deep)}
+.bnf-space-stage{display:grid;grid-template-columns:1.45fr 1fr;gap:36px;align-items:center;background:#F7FAFC;border-radius:var(--radius-xl);padding:24px;border:1px solid #E6EEF6}
+.bnf-space-img{border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:16/10;background:#E9EFF8}
+.bnf-space-img img{width:100%;height:100%;object-fit:cover}
+.bnf-space-info{padding:12px 16px}
+.bnf-space-info h3{font-size:clamp(26px,2.6vw,34px);margin-bottom:14px;color:var(--primary-deep);font-weight:800}
+.bnf-space-info p{margin:0 0 26px;color:var(--muted);font-size:17px;line-height:1.82}
+
+/* ── S06 & S07: Signature Pastel Ice-Blue Band (#E9EFF8) ── */
+.bnf-ice{background:var(--sky-band);padding:124px 0}
+.bnf-ice + .bnf-ice{padding-top:20px;padding-bottom:132px}
+.bnf-ice-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-bottom:48px}
+.bnf-ice-head h2{font-size:clamp(32px,3.6vw,48px);color:var(--primary-deep);font-weight:800;letter-spacing:-0.035em}
+.bnf-ice-head p{margin:10px 0 0;color:#41464F;font-size:17px;max-width:680px}
+
+.bnf-sub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.bnf-sub-card{background:#fff;border-radius:var(--radius-lg);padding:34px 30px;display:flex;flex-direction:column;box-shadow:0 8px 26px rgba(7,29,69,.05);transition:transform .2s,box-shadow .2s}
+.bnf-sub-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(7,29,69,.1)}
+.bnf-sub-tag{font-size:12.5px;font-weight:800;letter-spacing:.14em;color:var(--primary);margin-bottom:12px}
+.bnf-sub-card h3{font-size:25px;font-weight:800;color:var(--primary-deep);margin-bottom:8px}
+.bnf-sub-sub{font-size:14px;font-weight:600;color:var(--teal-accent);margin:0 0 12px}
+.bnf-sub-card p.desc{margin:0 0 18px;color:var(--muted);font-size:14.5px;line-height:1.7}
+.bnf-sub-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:14px;border-top:1px solid #EEF2F7}
+.bnf-sub-links a{font-size:13px;font-weight:600;color:var(--primary-deep);background:#F3F7FC;padding:5px 11px;border-radius:999px;transition:.15s}
+.bnf-sub-links a:hover{background:var(--primary-deep);color:#fff}
+
+.bnf-spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.bnf-spec-card{display:grid;grid-template-columns:220px 1fr;gap:0;background:#fff;border-radius:var(--radius-lg);overflow:hidden;box-shadow:0 8px 26px rgba(7,29,69,.06);transition:transform .2s}
+.bnf-spec-card:hover{transform:translateY(-4px)}
+.bnf-spec-card img{width:100%;height:100%;object-fit:cover;min-height:210px}
+.bnf-spec-body{padding:26px 26px;display:flex;flex-direction:column}
+.bnf-spec-no{font-size:13px;font-weight:800;color:var(--primary);margin-bottom:6px}
+.bnf-spec-body h3{font-size:20px;color:var(--primary-deep);margin-bottom:10px;line-height:1.38}
+.bnf-spec-body p{margin:0 0 14px;color:var(--muted);font-size:14.5px;line-height:1.7}
+.bnf-spec-go{margin-top:auto;font-size:14px;font-weight:700;color:var(--primary)}
+
+/* ── S08: Equipment Slider ── */
+.bnf-eq-sec{padding:112px 0;background:#fff}
+.bnf-eq-stage{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;background:#F7FAFC;border-radius:var(--radius-xl);padding:44px;border:1px solid #E6EEF6}
+.bnf-eq-media{background:#fff;border-radius:var(--radius-lg);padding:28px;aspect-ratio:4/3;display:grid;place-items:center;border:1px solid #EEF2F7}
+.bnf-eq-media img{max-height:300px;width:auto;object-fit:contain}
+.bnf-eq-info h3{font-size:clamp(28px,2.8vw,36px);font-weight:800;color:var(--primary-deep);margin:10px 0 18px}
+.bnf-eq-info p{margin:0 0 28px;color:var(--muted);font-size:17.5px;line-height:1.82}
+.bnf-eq-nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bnf-eq-arrow{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--primary-deep);font-size:20px;cursor:pointer;display:grid;place-items:center}
+.bnf-eq-arrow:hover{background:var(--primary-deep);color:#fff}
+.bnf-eq-dots{display:flex;gap:6px;margin-left:8px;flex-wrap:wrap}
+.bnf-eq-dots button{width:10px;height:10px;border-radius:999px;border:0;background:#CBD5E1;cursor:pointer;padding:0;transition:.2s}
+.bnf-eq-dots button[aria-selected="true"]{width:28px;background:var(--primary-deep)}
+
+/* ── S09: FAQ & Clinic Info Strip + Pre-Footer Contact ── */
+.bnf-faq-sec{padding:92px 0;background:#F7FAFC;border-top:1px solid #E6EEF6}
+.faq-list{display:grid;gap:12px;margin-top:24px}
+.faq-item{background:#fff;border:1px solid #E2E8F0;border-radius:16px;overflow:hidden}
+.faq-item summary{cursor:pointer;padding:20px 24px;font-weight:700;font-size:16.5px;color:var(--primary-deep);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq-item summary::after{content:"+";font-size:22px;color:var(--primary);flex:none}
+.faq-item[open] summary::after{content:"−"}
+.faq-item .faq-a{padding:0 24px 20px;color:var(--muted);line-height:1.78}
+
+/* ── S10: Doctor Column (Naver Blog Posts) ── */
+.bnf-col-sec{padding:96px 0;background:#fff;border-top:1px solid #E6EEF6}
+.bnf-col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.bnf-col-card{display:flex;flex-direction:column;background:#F8FAFC;border:1px solid #E6EEF6;border-radius:20px;padding:26px 26px 24px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.bnf-col-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,32,99,.09);border-color:var(--sky-accent);background:#fff}
+.bnf-col-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.bnf-col-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;background:var(--sky-band);color:var(--primary-deep);font-size:12px;font-weight:800}
+.bnf-col-date{font-size:12.5px;color:var(--muted-soft);font-weight:600}
+.bnf-col-card h3{font-size:18.5px;font-weight:800;line-height:1.45;color:var(--primary-deep);margin:0 0 12px;letter-spacing:-0.025em}
+.bnf-col-card p{margin:0 0 18px;font-size:14.5px;color:var(--muted);line-height:1.72}
+.bnf-col-go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--primary)}
+.bnf-col-go .nb-dot{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;background:#03C75A;color:#fff;font-size:10.5px;font-weight:900;line-height:1}
+
+.bnf-contact{padding:84px 0;background:#fff;border-top:1px solid #EEF2F7}
+.bnf-contact-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:36px;align-items:start}
+.bnf-contact h3{font-size:15px;font-weight:700;color:var(--primary);margin-bottom:12px}
+.bnf-contact .big{font-size:clamp(24px,2.2vw,30px);font-weight:800;color:var(--primary-deep);margin:0 0 10px;line-height:1.38}
+.bnf-contact p{margin:0 0 8px;color:var(--muted);font-size:14.5px}
+.bnf-cta-stack{display:grid;gap:10px;margin-top:12px}
+.bnf-cta-row{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-radius:14px;font-weight:700;font-size:15px;transition:.16s}
+.bnf-cta-naver{background:#03C75A;color:#fff}
+.bnf-cta-kakao{background:#FEE500;color:#191919}
+.bnf-cta-tel{background:var(--primary-deep);color:#fff}
+.bnf-cta-row:hover{filter:brightness(.95);transform:translateY(-1px)}
+
+/* ── Minimalist Dark Brand Footer ── */
+.bnf-footer{background:var(--footer-bg);color:#CBD5E1;padding:34px 0;font-size:13.5px}
+.bnf-footer-in{width:min(1366px,100% - 48px);margin-inline:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px}
+.bnf-footer-links{display:flex;flex-wrap:wrap;gap:16px}
+.bnf-footer-links a{color:#fff;font-weight:600}
+.bnf-footer-links a:hover{text-decoration:underline}
+.bnf-footer-meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:#94A3B8;margin-top:12px;width:100%}
+
+/* ── PC Right Floating Quick Banner (Brand Deep Navy Capsule) ── */
+.bnf-quick{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:52;display:flex;flex-direction:column;background:var(--primary-deep);border-top:8px solid #001440;border-radius:14px;overflow:hidden;box-shadow:0 14px 32px rgba(0,32,99,.26);width:84px}
+.bnf-quick a,.bnf-quick button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:15px 6px 14px;border:0;background:transparent;color:#fff;font-size:12.5px;font-weight:700;letter-spacing:-0.02em;white-space:nowrap;text-align:center;line-height:1.2;cursor:pointer;font-family:inherit;transition:background .16s}
+.bnf-quick a svg,.bnf-quick button svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.bnf-quick a svg.ico-brand{width:26px;height:26px}
+.bnf-quick a.is-primary{background:#133A85}
+.bnf-quick a:hover,.bnf-quick button:hover{background:#0D2E6F;color:#fff}
+.bnf-quick a.is-primary:hover{background:#1B479B;color:#fff}
+.bnf-quick button.is-top{border-top:1px solid rgba(255,255,255,.24);padding:13px 6px 15px;gap:3px;font-size:13px;font-weight:900;letter-spacing:.04em}
+.bnf-quick button.is-top svg{width:20px;height:16px;stroke-width:2.6}
+
+/* ── Subpage Hero ── */
+.bnf-subhero-wrap{padding:12px 36px 0;background:#fff}
+.bnf-subhero{max-width:1366px;margin-inline:auto;border-radius:24px;background:linear-gradient(120deg,#EAF5FC 0%,#E3EFFA 65%,#D9EAF7 100%);padding:48px 56px 52px;position:relative;overflow:hidden}
+.bnf-subhero::after{content:"";position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(45,96,137,.12),transparent 70%)}
+.bnf-crumbs{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:14.5px;font-weight:600;color:var(--primary-deep);margin:0 0 18px;padding:0;list-style:none}
+.bnf-crumbs li+li::before{content:"·";margin-right:10px;color:#94A3B8}
+.bnf-subhero h1{font-size:clamp(32px,4vw,52px);color:var(--primary-deep);font-weight:800;max-width:920px;line-height:1.28;letter-spacing:-0.035em}
+.bnf-subhero-meta{display:inline-flex;flex-wrap:wrap;gap:8px 14px;margin-top:18px;font-size:13.5px;color:var(--primary);font-weight:600}
+
+/* ── Subpage Article Prose & Tables ── */
+.bnf-page{padding:52px 0 88px;max-width:920px}
+.bnf-page-wide{padding:52px 0 88px}
+.kplant-answer,.answer-box{background:var(--sky-hero);border-left:4px solid var(--primary);border-radius:0 18px 18px 0;padding:24px 28px;margin:0 0 34px}
+.kplant-answer__label,.answer-box h2{margin:0 0 8px;font-size:13.5px;font-weight:800;letter-spacing:.08em;color:var(--primary);text-transform:uppercase}
+.kplant-answer p,.answer-box p{margin:0;font-size:16.5px;color:var(--primary-deep);font-weight:500}
+.review-badge{display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border-radius:8px;background:#fff;border:1px solid var(--line);font-size:13px;color:var(--muted);margin-top:12px}
+.prose section,.wp-block-group>section{margin:34px 0}
+.prose h2,.wp-block-group h2{font-size:23px;color:var(--primary-deep);margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--sky-band)}
+.prose h3,.wp-block-group h3{font-size:18px;color:var(--ink);margin:20px 0 8px}
+.prose ul,.prose ol,.wp-block-group ul,.wp-block-group ol{padding-left:22px;margin:10px 0}
+.prose li,.wp-block-group li{margin:6px 0}
+.table-wrap,.wp-block-table{overflow-x:auto;margin:18px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line-soft);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{padding:13px 16px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top}
+thead th{background:var(--primary-deep);color:#fff;font-weight:700}
+tbody th{background:#F7FAFC;color:var(--primary-deep);font-weight:700;width:25%}
+tr.is-today td,tr.is-today th{background:var(--sky-hero);font-weight:700}
+tr.is-closed td{color:#b4513c;font-weight:600}
+
+/* Fees UI */
+.fees-toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin:20px 0 16px}
+.fees-search{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;padding:10px 18px;background:#fff;flex:1;min-width:240px;max-width:440px}
+.fees-search input{border:0;outline:0;width:100%;font-size:15px;font-family:inherit}
+.fees-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.fees-tabs button{border:1px solid var(--line-soft);background:#fff;color:var(--muted);padding:9px 16px;border-radius:999px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit}
+.fees-tabs button[aria-pressed="true"]{background:var(--primary-deep);color:#fff;border-color:var(--primary-deep)}
+.fee-group[hidden],.fee-row[hidden]{display:none}
+.fee-amount{font-weight:700;color:var(--primary-deep);white-space:nowrap}
+
+.sources{margin-top:36px;padding:20px 24px;background:#F7FAFC;border-radius:16px;font-size:13.5px;color:var(--muted)}
+.sources h3{font-size:14px;color:var(--primary-deep);margin-bottom:8px}
+.sources ul{margin:0;padding-left:18px}
+
+/* Mobile bottom bar */
+.bnf-mob-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:55;background:#fff;border-top:1px solid var(--line-soft);height:64px;grid-template-columns:repeat(4,1fr)}
+.bnf-mob-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11.5px;font-weight:700;color:var(--primary-deep)}
+.bnf-mob-bar a svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bnf-mob-bar a svg.ico-brand{width:21px;height:21px;stroke:none;fill:none}
+.bnf-mob-bar a.is-main{background:var(--primary-deep);color:#fff}
+
+@media(max-width:1180px){
+  .bnf-quick{display:none}
+}
+@media(max-width:1120px){
+  .bnf-nav,.bnf-status-pill{display:none}
+  .bnf-menu-btn{display:grid}
+  .bnf-s02-head,.bnf-space-stage,.bnf-eq-stage,.bnf-contact-grid{grid-template-columns:1fr}
+  .bnf-doc-grid,.bnf-access-grid,.bnf-sub-grid,.bnf-col-grid{grid-template-columns:repeat(2,1fr)}
+  .bnf-spec-grid{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  .wrap{width:calc(100% - 32px)}
+  .bnf-s01-hero,.bnf-subhero-wrap{padding:8px 14px 0}
+  .bnf-subhero{padding:32px 22px 36px;border-radius:20px}
+  .bnf-s01-card{border-radius:20px;min-height:540px}
+  .bnf-s01-inner{width:calc(100% - 40px);padding:36px 0 88px}
+  .bnf-s01-inner h1{font-size:clamp(28px,7.5vw,38px);margin-bottom:14px}
+  .bnf-s01-lead{font-size:15.5px;margin-bottom:22px}
+  .bnf-s01-btns{gap:8px}
+  .bnf-s01-btns .btn{padding:11px 18px;font-size:14px}
+  .bnf-hero-ctrl{width:calc(100% - 40px);bottom:20px}
+  .bnf-hero-hours{display:none}
+  .bnf-doc-grid,.bnf-doc-stage-grid,.bnf-access-grid,.bnf-sub-grid,.bnf-col-grid,.about-pillars{grid-template-columns:1fr}
+  .bnf-spec-card{grid-template-columns:1fr}
+  .bnf-sec,.bnf-ice,.bnf-eq-sec{padding:64px 0}
+  .bnf-mob-bar{display:grid}
+  body{padding-bottom:66px}
+}
+@media print{.bnf-header,.bnf-quick,.bnf-mob-bar,.fees-toolbar,.fees-tabs{display:none!important}}

@@ -1,0 +1,292 @@
+/* 아주척마디의원 — 공식 브랜드 컬러(딥네이비 #142C52 · 시그니처 청록 #288491) 디자인 */
+:root {
+  --teal: #288491;
+  --teal-ink: #257A86;
+  --teal-bright: #5CC4D0;
+  --teal-tint: #EEF5F6;
+  --navy: #142C52;
+  --navy-deep: #0F2342;
+  --video-bg: #0D1E38;
+  --ink: #1E252D;
+  --muted: #5A6572;
+  --gray-bg: #F4F8F9;
+  --line: #DCE7EA;
+  --wrap: 1200px;
+  --header-h: 81px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",sans-serif;color:var(--ink);background:#fff;line-height:1.78;word-break:keep-all;overflow-wrap:anywhere;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;letter-spacing:-0.025em}
+section[id]{scroll-margin-top:86px}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:12px;top:12px}
+
+/* ── Transparent-to-White Sticky Header (81px) ── */
+.gc-header{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--header-h);background:rgba(255,255,255,.96);border-bottom:1px solid rgba(20,44,82,.08);transition:.25s}
+.is-home .gc-header{background:transparent;border-bottom-color:rgba(255,255,255,.18)}
+.is-home .gc-header.is-scrolled{background:rgba(255,255,255,.97);border-bottom-color:rgba(20,44,82,.09);box-shadow:0 4px 18px rgba(15,35,66,.08)}
+.gc-header-in{width:min(1340px,100% - 48px);height:100%;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.gc-logo img{height:34px;width:auto;max-width:190px;object-fit:contain;transition:.2s}
+.is-home .gc-header:not(.is-scrolled) .gc-logo img{filter:brightness(0) invert(1)}
+.gc-nav{display:flex;align-items:center;gap:4px;height:100%}
+.gc-nav-item{position:relative;height:100%;display:flex;align-items:center}
+.gc-nav-link{padding:0 18px;font-size:15.5px;font-weight:700;color:var(--navy);white-space:nowrap;transition:color .16s}
+.is-home .gc-header:not(.is-scrolled) .gc-nav-link{color:#fff}
+.gc-nav-item:hover .gc-nav-link{color:var(--teal-ink)}
+.is-home .gc-header:not(.is-scrolled) .gc-nav-item:hover .gc-nav-link{color:var(--teal-bright)}
+.gc-sub{position:absolute;left:50%;top:100%;transform:translateX(-50%);min-width:210px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--teal);padding:8px 0;box-shadow:0 14px 32px rgba(15,35,66,.12);opacity:0;visibility:hidden;transition:.16s}
+.gc-nav-item:hover .gc-sub,.gc-nav-item:focus-within .gc-sub{opacity:1;visibility:visible}
+.gc-sub a{display:block;padding:9px 18px;font-size:14.5px;color:#333;white-space:nowrap}
+.gc-sub a:hover,.gc-sub a[aria-current="page"]{background:var(--teal-tint);color:var(--navy);font-weight:700}
+
+.gc-head-right{display:flex;align-items:center;gap:10px}
+.gc-status{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:4px;background:var(--teal-tint);font-size:13px;font-weight:700;color:var(--navy)}
+.is-home .gc-header:not(.is-scrolled) .gc-status{background:rgba(255,255,255,.16);color:#fff}
+.gc-status .dot{width:7px;height:7px;border-radius:50%;background:#94a3b8}
+.gc-status.is-open .dot{background:#22c55e}
+.gc-tel-pill{padding:9px 18px;background:var(--teal);color:#fff;font-weight:800;font-size:14px;border-radius:4px;transition:.18s}
+.gc-tel-pill:hover{background:var(--navy)}
+.gc-menu-btn{display:none;width:42px;height:42px;border:1px solid currentColor;background:transparent;color:var(--navy);cursor:pointer;place-content:center;gap:4px}
+.is-home .gc-header:not(.is-scrolled) .gc-menu-btn{color:#fff}
+.gc-menu-btn span{display:block;width:18px;height:2px;background:currentColor}
+
+/* Mobile Drawer */
+.gc-drawer{position:fixed;inset:0;z-index:95;background:rgba(15,35,66,.97);color:#fff;overflow-y:auto;padding:24px 0 64px}
+.gc-drawer[hidden]{display:none}
+.gc-drawer-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.15)}
+.gc-drawer-close{width:42px;height:42px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.gc-drawer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:24px;padding:28px 0}
+.gc-drawer-grid h3{color:var(--teal-bright);font-size:16px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.14)}
+.gc-drawer-grid ul{list-style:none;margin:0;padding:0}
+.gc-drawer-grid li{margin:7px 0}
+
+/* ── S01: Full-Bleed Hero + 4-Column Bottom Overlapping Clinic Strip ── */
+.gc-hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--header-h) + 60px) 0 180px;background:var(--navy-deep) center/cover no-repeat;color:#fff;isolation:isolate}
+.gc-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,35,66,.86) 0%,rgba(20,44,82,.66) 52%,rgba(15,35,66,.34) 100%);z-index:-1}
+.gc-hero-eyebrow{display:inline-block;font-size:13.5px;font-weight:800;letter-spacing:.18em;color:var(--teal-bright);margin-bottom:18px;text-transform:uppercase}
+.gc-hero h1{color:#fff;font-size:clamp(38px,4.8vw,64px);font-weight:800;line-height:1.22;letter-spacing:-0.04em;max-width:880px;margin-bottom:22px}
+.gc-hero p{font-size:clamp(17px,1.45vw,21px);color:rgba(255,255,255,.92);max-width:680px;margin:0 0 34px;line-height:1.75}
+.gc-hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;font-size:15px;font-weight:700;border:1.5px solid transparent;border-radius:4px;cursor:pointer;transition:.18s}
+.btn-brand{background:var(--teal);color:#fff}
+.btn-brand:hover{background:#1f6f7a;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--teal)}
+.btn-line{background:#fff;color:var(--navy);border-color:var(--line)}
+.btn-line:hover{border-color:var(--teal);background:var(--teal-tint)}
+
+/* 4-Column Bottom Clinic Bar */
+.gc-hero-bar{position:absolute;left:0;right:0;bottom:0;z-index:4;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-top:3px solid var(--teal)}
+.gc-hero-bar-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.gc-hero-tile{padding:24px 26px;border-right:1px solid var(--line);color:var(--navy);transition:.2s;display:flex;flex-direction:column;justify-content:space-between}
+.gc-hero-tile:last-child{border-right:0}
+.gc-hero-tile:hover{background:var(--navy);color:#fff}
+.gc-hero-tile strong{font-size:22px;font-weight:800;display:block;margin-bottom:6px;letter-spacing:-0.025em}
+.gc-hero-tile span{font-size:14.5px;color:var(--muted)}
+.gc-hero-tile:hover span{color:#D4E6E9}
+
+/* ── Brand Slogan Philosophy Strip (Repeat Slogan Exposure) ── */
+.gc-slogan-band{background:var(--navy);color:#fff;padding:54px 0;border-bottom:4px solid var(--teal)}
+.gc-slogan-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:32px}
+.gc-slogan-top h2{color:#fff;font-size:clamp(26px,3.2vw,40px);font-weight:800;letter-spacing:-0.03em;margin-top:8px}
+.gc-slogan-top p{margin:0;color:#D4E6E9;font-size:16px;max-width:460px}
+.gc-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gc-pillar{background:rgba(255,255,255,.07);border:1px solid rgba(92,196,208,.28);border-radius:10px;padding:22px 24px}
+.gc-pillar span{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--teal-bright);margin-bottom:6px}
+.gc-pillar strong{display:block;font-size:19px;color:#fff;margin-bottom:6px}
+.gc-pillar p{margin:0;font-size:14.5px;color:#D4E6E9;line-height:1.65}
+
+/* ── S02: Horizontal Split Clinic Carousel ── */
+.gc-sec{padding:118px 0}
+.gc-sec-gray{background:var(--gray-bg)}
+.gc-split-carousel{display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:start}
+.gc-en-label{font-size:13px;font-weight:800;letter-spacing:.2em;color:var(--teal-ink);text-transform:uppercase;margin:0 0 14px}
+.gc-main-tit h2{font-size:clamp(30px,3.2vw,42px);line-height:1.3;letter-spacing:-0.035em;font-weight:800;margin-bottom:16px;color:var(--navy)}
+.gc-main-tit p{margin:0 0 26px;color:var(--muted);font-size:16.5px}
+.gc-arrows{display:flex;gap:8px}
+.gc-arrows button{width:44px;height:44px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:20px;cursor:pointer;transition:.16s}
+.gc-arrows button:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+
+.gc-card-track{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gc-clinic-card{background:#fff;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.gc-clinic-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(20,44,82,.1);border-color:var(--teal)}
+.gc-clinic-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.gc-clinic-card-body{padding:24px;display:flex;flex-direction:column;flex:1}
+.gc-clinic-card-body h3{font-size:23px;font-weight:800;margin-bottom:10px;color:var(--navy)}
+.gc-clinic-card-body p{margin:0 0 16px;color:var(--muted);font-size:14.5px;line-height:1.7}
+.gc-clinic-card-body .go{margin-top:auto;font-size:14px;font-weight:800;color:var(--teal-ink)}
+
+/* ── S03: Editorial Doctor Greeting & Full Bio ── */
+.gc-doc-grid{display:grid;grid-template-columns:440px 1fr;gap:56px;align-items:center}
+.gc-doc-photo{position:relative}
+.gc-doc-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-bottom:6px solid var(--teal)}
+.gc-doc-content h2{font-size:clamp(30px,3.4vw,44px);line-height:1.3;letter-spacing:-0.035em;font-weight:800;margin-bottom:18px;color:var(--navy)}
+.gc-doc-quote{margin:0 0 18px;padding:14px 20px;background:#fff;border-left:4px solid var(--teal);font-size:18px;font-weight:800;color:var(--navy)}
+.gc-doc-content .lead{font-size:18px;color:#333;line-height:1.8;margin:0 0 28px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.gc-bio-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin-bottom:28px}
+.gc-bio-cols ul{list-style:none;margin:0;padding:0;font-size:14.5px;color:#3B4652}
+.gc-bio-cols li{padding:5px 0 5px 14px;position:relative}
+.gc-bio-cols li::before{content:"";position:absolute;left:0;top:14px;width:5px;height:5px;background:var(--teal);border-radius:50%}
+
+/* ── S04: 5-Tab Specialty & Equipment Strip ── */
+.gc-tabs{display:flex;flex-wrap:wrap;border-bottom:2px solid var(--navy);margin:28px 0 32px}
+.gc-tabs button{padding:14px 24px;border:0;background:transparent;font-size:15.5px;font-weight:700;color:var(--muted);cursor:pointer;font-family:inherit;position:relative}
+.gc-tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
+.gc-tab-panel{display:none}
+.gc-tab-panel.is-active{display:block}
+.gc-item-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gc-item-card{background:#fff;border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;transition:.18s}
+.gc-item-card:hover{border-color:var(--teal);transform:translateY(-2px);box-shadow:0 10px 24px rgba(20,44,82,.08)}
+.gc-item-card h3{font-size:18px;font-weight:800;margin-bottom:8px;color:var(--navy)}
+.gc-item-card p{margin:0 0 14px;font-size:14px;color:var(--muted)}
+.gc-item-card span{margin-top:auto;font-size:13.5px;font-weight:700;color:var(--teal-ink)}
+
+.gc-eq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.gc-eq-card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.gc-eq-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(20,44,82,.1);border-color:var(--teal)}
+.gc-eq-stage{background:#fff;aspect-ratio:4/3;display:grid;place-items:center;padding:20px;border-bottom:1px solid #EEF3F5}
+.gc-eq-stage img{max-height:190px;max-width:100%;width:auto;height:auto;object-fit:contain}
+.gc-eq-body{padding:20px;display:flex;flex-direction:column;flex:1}
+.gc-eq-cat{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--teal-ink);background:var(--teal-tint);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.gc-eq-body h3{font-size:17.5px;font-weight:800;color:var(--navy);margin:0 0 8px;line-height:1.35}
+.gc-eq-body p{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
+
+/* ── S05: Dark Navy "원장이 직접 설명합니다" YouTube 섹션 ── */
+.ad-video-sec{background:var(--video-bg);color:#E5E7EB;padding:120px 0}
+.ad-video-head{text-align:center;max-width:740px;margin:0 auto 54px}
+.ad-video-label{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--teal-bright);margin-bottom:14px}
+.ad-video-head h2{font-size:clamp(32px,3.8vw,48px);color:#fff;font-weight:800;letter-spacing:-0.035em;margin-bottom:14px}
+.ad-video-head h2 span{color:var(--teal-bright)}
+.ad-video-head p{margin:0;color:#C4D6E5;font-size:17.5px}
+.ad-video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ad-video-card{background:rgba(255,255,255,.06);border:1px solid rgba(92,196,208,.22);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.ad-video-card:hover{transform:translateY(-4px);border-color:var(--teal-bright)}
+.ad-video-thumb{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;cursor:pointer;display:block}
+.ad-video-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s,opacity .2s}
+.ad-video-card:hover .ad-video-thumb img{transform:scale(1.04);opacity:.88}
+.ad-play-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:38px;border-radius:10px;background:rgba(230,20,20,.88);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.38)}
+.ad-play-btn::after{content:"";border-style:solid;border-width:7px 0 7px 13px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.ad-video-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.ad-video-body h3{font-size:20px;line-height:1.4;color:#fff;font-weight:800;margin-bottom:10px}
+.ad-video-body p{margin:0 0 16px;color:#C4D6E5;font-size:14.5px;line-height:1.68}
+.ad-video-link{margin-top:auto;font-size:13.5px;font-weight:700;color:var(--teal-bright);display:inline-flex;align-items:center;gap:6px}
+.ad-video-foot{text-align:center;margin-top:36px}
+
+/* ── S06: FAQ ── */
+.faq-list{display:grid;gap:10px;margin-top:24px}
+.faq-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal)}
+.faq-item summary{cursor:pointer;padding:18px 22px;font-weight:700;font-size:16px;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center}
+.faq-item summary::after{content:"+";font-size:20px;color:var(--teal-ink)}
+.faq-item[open] summary::after{content:"−"}
+.faq-item .faq-a{padding:0 22px 18px;color:var(--muted)}
+
+/* ── S07: Doctor Column (Naver Blogs: ajoutntn + daizyeee) ── */
+.gc-col-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:32px}
+.gc-col-head h2{font-size:clamp(26px,3vw,38px);font-weight:800;color:var(--navy);margin-top:6px}
+.gc-col-links{display:flex;flex-wrap:wrap;gap:10px}
+.gc-col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gc-col-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--teal);padding:26px 24px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.gc-col-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(20,44,82,.1);border-color:var(--navy)}
+.gc-col-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.gc-col-tag{display:inline-block;padding:3px 10px;background:var(--teal-tint);color:var(--teal-ink);font-size:12px;font-weight:800}
+.gc-col-date{font-size:12.5px;color:#6E7D8B;font-weight:600}
+.gc-col-card h3{font-size:18px;font-weight:800;line-height:1.45;color:var(--navy);margin:0 0 12px;letter-spacing:-0.025em}
+.gc-col-card p{margin:0 0 18px;font-size:14.2px;color:var(--muted);line-height:1.7}
+.gc-col-go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:800;color:var(--teal-ink)}
+.gc-col-go .nb-dot{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:4px;background:#03C75A;color:#fff;font-size:10.5px;font-weight:900;line-height:1}
+
+/* ── Brand Closing Slogan Strip + 4-Column Deep Navy Footer ── */
+.gc-ft-slogan{background:var(--teal);color:#fff;padding:34px 0}
+.gc-ft-slogan-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.gc-ft-slogan strong{font-size:clamp(22px,2.6vw,32px);font-weight:800;letter-spacing:-0.03em;display:block}
+.gc-ft-slogan span{font-size:15px;color:#E6F7F9}
+.gc-footer{background:var(--navy-deep);color:#D4E2EE;padding:64px 0 40px;font-size:14.5px}
+.gc-ft-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.14)}
+.gc-ft-col h3{font-size:14px;font-weight:800;color:var(--teal-bright);letter-spacing:.08em;margin-bottom:16px}
+.gc-ft-tel{font-size:36px;font-weight:800;color:#fff;letter-spacing:-0.02em;display:block;margin-bottom:12px}
+.gc-ft-col p{margin:0 0 8px;line-height:1.65;color:#C8DAE8}
+.gc-ft-sns{display:grid;gap:8px}
+.gc-ft-sns a{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#fff;font-weight:600;font-size:14px;transition:.16s}
+.gc-ft-sns a:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.gc-ft-bottom{padding-top:26px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;font-size:13px;color:#9AB3C9}
+.gc-ft-links{display:flex;flex-wrap:wrap;gap:14px}
+.gc-ft-links a{color:#E5F0F8;font-weight:600}
+
+/* Floating Quick Aside (Brand Signature Teal Capsule) */
+.gc-quick{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;background:var(--teal);border-top:8px solid #1C6772;border-radius:14px;overflow:hidden;box-shadow:0 14px 32px rgba(15,35,66,.26);width:84px}
+.gc-quick a,.gc-quick button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:15px 6px 14px;border:0;background:transparent;color:#fff;font-size:12.5px;font-weight:700;letter-spacing:-0.02em;white-space:nowrap;text-align:center;line-height:1.2;cursor:pointer;font-family:inherit;transition:background .16s}
+.gc-quick a svg,.gc-quick button svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.gc-quick a svg.ico-brand{width:26px;height:26px}
+.gc-quick a.is-brand{background:#3296A4}
+.gc-quick a:hover,.gc-quick button:hover{background:#20717D;color:#fff}
+.gc-quick a.is-brand:hover{background:#3AA3B2;color:#fff}
+.gc-quick button.is-top{border-top:1px solid rgba(255,255,255,.26);padding:13px 6px 15px;gap:3px;font-size:13px;font-weight:900;letter-spacing:.04em}
+.gc-quick button.is-top svg{width:20px;height:16px;stroke-width:2.6}
+
+/* Subpages */
+.gc-subhero{padding:calc(var(--header-h) + 52px) 0 48px;background:var(--navy-deep) center/cover no-repeat;color:#fff;position:relative;isolation:isolate}
+.gc-subhero::before{content:"";position:absolute;inset:0;background:rgba(15,35,66,.82);z-index:-1}
+.gc-subhero h1{color:#fff;font-size:clamp(28px,3.6vw,44px);font-weight:800;margin-top:8px}
+.gc-crumbs{background:var(--gray-bg);border-bottom:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.gc-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:12px 0}
+.gc-crumbs li+li::before{content:"›";margin-right:8px}
+
+.gc-page{padding:48px 0 80px;max-width:920px}
+.gc-page-wide{padding:48px 0 80px}
+.aju-answer,.answer-box{background:var(--teal-tint);border-left:4px solid var(--teal);padding:22px 26px;margin:0 0 32px}
+.aju-answer__label,.answer-box h2{margin:0 0 8px;font-size:13.5px;font-weight:800;color:var(--teal-ink);letter-spacing:.06em}
+.aju-answer p,.answer-box p{margin:0;font-size:16.5px;color:var(--navy);font-weight:500}
+.review-badge{display:inline-flex;gap:8px;padding:6px 12px;background:#fff;border:1px solid var(--line);font-size:13px;color:var(--muted);margin-top:10px}
+.prose section,.wp-block-group>section{margin:32px 0}
+.prose h2,.wp-block-group h2{font-size:22px;color:var(--navy);margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--teal)}
+.prose ul,.prose ol,.wp-block-group ul,.wp-block-group ol{padding-left:22px;margin:10px 0}
+.table-wrap,.wp-block-table{overflow-x:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:15px}
+th,td{padding:12px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--navy);color:#fff;font-weight:700}
+tbody th{background:var(--gray-bg);color:var(--navy);font-weight:700;width:24%}
+tr.is-today td,tr.is-today th{background:var(--teal-tint);font-weight:700}
+tr.is-closed td{color:#b4513c;font-weight:600}
+
+/* Fees UI */
+.fees-toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin:20px 0 14px}
+.fees-search{display:flex;align-items:center;border:1.5px solid var(--line);padding:9px 16px;background:#fff;flex:1;min-width:240px;max-width:440px}
+.fees-search input{border:0;outline:0;width:100%;font-size:15px;font-family:inherit}
+.fees-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.fees-tabs button{border:1px solid var(--line);background:#fff;color:var(--navy);padding:8px 15px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit}
+.fees-tabs button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.fee-group[hidden],.fee-row[hidden]{display:none}
+.fee-amount{font-weight:800;color:var(--navy);white-space:nowrap}
+.sources{margin-top:32px;padding:18px 22px;background:var(--gray-bg);font-size:13.5px;color:var(--muted)}
+
+.gc-mob-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:55;background:#fff;border-top:1px solid var(--line);height:62px;grid-template-columns:repeat(4,1fr)}
+.gc-mob-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11.5px;font-weight:800;color:var(--navy)}
+.gc-mob-bar a svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gc-mob-bar a svg.ico-brand{width:21px;height:21px;stroke:none;fill:none}
+.gc-mob-bar a.is-main{background:var(--teal);color:#fff}
+
+@media(max-width:1120px){
+  .gc-nav,.gc-status,.gc-quick{display:none}
+  .gc-menu-btn{display:grid}
+  .gc-split-carousel,.gc-doc-grid,.gc-ft-grid,.gc-pillars{grid-template-columns:1fr}
+  .gc-card-track,.ad-video-grid,.gc-col-grid{grid-template-columns:repeat(2,1fr)}
+  .gc-item-grid,.gc-eq-grid{grid-template-columns:repeat(2,1fr)}
+  .gc-hero-bar-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:720px){
+  .wrap{width:calc(100% - 32px)}
+  .gc-hero{padding:calc(var(--header-h) + 36px) 0 48px;min-height:auto;background-position:74% top}
+  .gc-hero h1{font-size:clamp(30px,7.6vw,38px)}
+  .gc-hero-bar{position:static;margin-top:32px}
+  .gc-card-track,.ad-video-grid,.gc-item-grid,.gc-eq-grid,.gc-col-grid,.gc-bio-cols,.gc-hero-bar-grid{grid-template-columns:1fr}
+  .gc-sec,.ad-video-sec{padding:60px 0}
+  .gc-mob-bar{display:grid}
+  body{padding-bottom:60px}
+}
+@media print{.gc-header,.gc-quick,.gc-mob-bar,.fees-toolbar,.fees-tabs{display:none!important}}

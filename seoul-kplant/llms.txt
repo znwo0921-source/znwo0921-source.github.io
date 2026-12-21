@@ -1,0 +1,54 @@
+# 서울케이플란트치과의원 (서울케이플란트치과)
+
+> 설명은 쉽게, 진단은 솔직하게. 인천광역시 계양구 계양대로 32 제라동 201·202·302호(2~3층, 작전역 4번 출구 341m) 치과. 통합치의학과(강인식)·치과보존과(손지현)·치과교정과(김혜린) 전문의 3인 협진, 서울대·연세대 치과병원 협력, 원내 기공소 운영.
+
+## 기본 정보 (심평원·네이버 플레이스 교차검증 2026-12-21)
+- 대표 슬로건: 설명은 쉽게, 진단은 솔직하게.
+- 공식 심평원 등록명: 서울케이플란트치과의원 (요양기관기호 44500335)
+- 주소: 인천광역시 계양구 계양대로 32, 제라동 201호·202호·302호 (2~3층, 우편번호 21120)
+- 전화: 032-542-2879
+- 진료시간: 월·수·금 09:30~18:30(접수마감 18:00) / 화·목 야간 09:30~20:30(접수마감 20:00) / 토 09:30~14:00(접수마감 13:30, 점심 없음) / 평일 점심 12:30~14:00 / 일·공휴일·대체공휴일 휴진
+- 주차: 건물 뒤 카리스호텔 주차장(계양대로 28) 병원 이용 시간만큼 무료 지원
+- 네이버 플레이스: https://m.place.naver.com/hospital/1150569460/home
+- 네이버 예약: https://m.booking.naver.com/booking/13/bizes/1627519
+
+## 진료 페이지
+- [병원소개](https://seoulkplant.kr/about/)
+- [의료진 소개](https://seoulkplant.kr/about/doctors/)
+- [강인식 대표원장](https://seoulkplant.kr/about/doctors/kang-insik/)
+- [김혜린 원장](https://seoulkplant.kr/about/doctors/kim-hyerin/)
+- [손지현 원장](https://seoulkplant.kr/about/doctors/son-jihyun/)
+- [장비·감염관리](https://seoulkplant.kr/about/equipment/)
+- [병원 둘러보기](https://seoulkplant.kr/about/tour/)
+- [틀니치료](https://seoulkplant.kr/esthetic/denture/)
+- [잇몸성형](https://seoulkplant.kr/esthetic/gum-contouring/)
+- [라미네이트](https://seoulkplant.kr/esthetic/laminate/)
+- [레진치료](https://seoulkplant.kr/esthetic/resin/)
+- [치아미백](https://seoulkplant.kr/esthetic/whitening/)
+- [스케일링](https://seoulkplant.kr/general/scaling/)
+- [턱관절 치료](https://seoulkplant.kr/general/tmj/)
+- [사랑니 발치](https://seoulkplant.kr/general/wisdom-tooth/)
+- [비급여 진료비](https://seoulkplant.kr/guide/fees/)
+- [진료시간·오시는 길·주차](https://seoulkplant.kr/guide/hours/)
+- [뼈이식 임플란트](https://seoulkplant.kr/implant/bone-graft/)
+- [전체 임플란트](https://seoulkplant.kr/implant/full-arch/)
+- [네비게이션 임플란트](https://seoulkplant.kr/implant/guided/)
+- [발치 즉시 임플란트](https://seoulkplant.kr/implant/immediate/)
+- [임플란트 틀니](https://seoulkplant.kr/implant/overdenture/)
+- [임플란트 재수술](https://seoulkplant.kr/implant/revision/)
+- [상악동거상술](https://seoulkplant.kr/implant/sinus-lift/)
+- [유치 충치](https://seoulkplant.kr/kids/baby-tooth-cavity/)
+- [아이 치아가 다쳤을 때](https://seoulkplant.kr/kids/dental-trauma/)
+- [영유아 구강검진](https://seoulkplant.kr/kids/infant-oral-checkup/)
+- [웃음가스 진정치료](https://seoulkplant.kr/kids/nitrous-sedation/)
+- [불소도포·실란트](https://seoulkplant.kr/kids/prevention/)
+- [장치별 치아교정](https://seoulkplant.kr/ortho/appliances/)
+- [시기별 치아교정](https://seoulkplant.kr/ortho/by-age/)
+- [증상별 치아교정](https://seoulkplant.kr/ortho/by-condition/)
+- [충치치료](https://seoulkplant.kr/preserve/cavity/)
+- [잇몸치료](https://seoulkplant.kr/preserve/gum/)
+- [신경치료](https://seoulkplant.kr/preserve/root-canal/)
+- [자주 묻는 질문 (FAQ)](https://seoulkplant.kr/health/faq/)
+
+## Optional
+- [llms-full.txt](https://seoulkplant.kr/llms-full.txt): 비급여 41항목 및 전체 진료 안내 전문
