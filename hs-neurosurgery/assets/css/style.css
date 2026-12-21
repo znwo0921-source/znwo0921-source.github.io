@@ -141,11 +141,11 @@ section[id]{scroll-margin-top:86px}
 .hs-bio-more summary{cursor:pointer;font-weight:700;color:var(--mocha-dark);margin:12px 0;font-size:15.5px}
 .hs-referral-note{margin-top:20px;padding:14px 18px;background:var(--linen);border-left:3px solid var(--gold);font-size:15px;color:var(--muted)}
 
-/* ── S05: 6-Condition Photo-Gradient Tile Grid ── */
+/* ── S05: 6-Condition Photo-Gradient Tile Grid (Anatomical Pain-Area Editorial Photos) ── */
 .hs-cond-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.hs-cond-tile{position:relative;border-radius:14px;overflow:hidden;min-height:270px;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;color:#fff;background:var(--mocha-dark) center/cover no-repeat;box-shadow:0 10px 26px rgba(45,31,26,.1);transition:transform .22s}
-.hs-cond-tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(45,31,26,.22) 0%,rgba(45,31,26,.88) 78%);z-index:0}
-.hs-cond-tile:hover{transform:translateY(-4px)}
+.hs-cond-tile{position:relative;border-radius:14px;overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;color:#fff;background:var(--mocha-dark) center 22%/cover no-repeat;box-shadow:0 10px 26px rgba(45,31,26,.11);transition:transform .22s,box-shadow .22s}
+.hs-cond-tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(45,31,26,.12) 0%,rgba(45,31,26,.38) 44%,rgba(45,31,26,.88) 84%);z-index:0}
+.hs-cond-tile:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(45,31,26,.18)}
 .hs-cond-tile > *{position:relative;z-index:1}
 .hs-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .hs-tags span{background:rgba(255,255,255,.92);color:var(--espresso);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
@@ -246,6 +246,12 @@ section[id]{scroll-margin-top:86px}
 .hs-col-card p{margin:0 0 18px;font-size:14.5px;color:var(--muted);line-height:1.72}
 .hs-col-go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--mocha-dark)}
 .hs-col-go .nb-dot{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;background:#03C75A;color:#fff;font-size:10.5px;font-weight:900;line-height:1}
+.col-blog-cta{margin-top:36px;padding:26px 28px;border-radius:14px;background:var(--linen);border:1px solid var(--line);border-left:4px solid var(--gold);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.col-blog-cta strong{display:block;font-size:18px;color:var(--espresso);margin-bottom:4px}
+.col-blog-cta p{margin:0;font-size:14.5px;color:var(--muted)}
+.col-blog-btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn-naver{background:#03C75A;color:#fff}
+.btn-naver:hover{background:#02a94c;color:#fff}
 
 /* ── Brand Closing Slogan Strip + Compact Mocha Footer ── */
 .hs-ft-slogan{background:var(--espresso);color:#F3ECE4;padding:38px 0;border-top:3px solid var(--gold)}

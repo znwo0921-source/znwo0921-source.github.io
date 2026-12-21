@@ -237,6 +237,12 @@ h1,h2,h3,h4{margin:0;letter-spacing:-0.025em;color:var(--ink)}
 .bnf-col-card p{margin:0 0 18px;font-size:14.5px;color:var(--muted);line-height:1.72}
 .bnf-col-go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--primary)}
 .bnf-col-go .nb-dot{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;background:#03C75A;color:#fff;font-size:10.5px;font-weight:900;line-height:1}
+.col-blog-cta{margin-top:38px;padding:28px 30px;border-radius:20px;background:var(--sky-hero);border:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.col-blog-cta strong{display:block;font-size:18px;color:var(--primary-deep);margin-bottom:4px}
+.col-blog-cta p{margin:0;font-size:14.5px;color:var(--muted)}
+.col-blog-btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn-naver{background:#03C75A;color:#fff}
+.btn-naver:hover{background:#02a94c;color:#fff}
 
 .bnf-contact{padding:84px 0;background:#fff;border-top:1px solid #EEF2F7}
 .bnf-contact-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:36px;align-items:start}

@@ -41,5 +41,14 @@
 - [척추관협착증](https://www.xn--oy2bo50abofzya69ew4d.com/spine/spinal-stenosis/)
 - [자주 묻는 질문 (FAQ)](https://www.xn--oy2bo50abofzya69ew4d.com/health/faq/)
 
+## 박광호 대표원장 통증 칼럼 (6편)
+- [원장님 칼럼 전체 목록](https://www.xn--oy2bo50abofzya69ew4d.com/column/)
+- [개원하고 가장 먼저 한 일은 초음파를 바꾸는 것이었습니다](https://www.xn--oy2bo50abofzya69ew4d.com/column/ultrasound-video-reading/): 엑스레이에서 뼈에 이상이 없어도 계속 아픈 이유 — 고해상도 초음파로 인대·힘줄·신경을 직접 보며 원인을 찾는 이유를 담았습니다.
+- [평택 오십견, 주사와 1:1 도수치료를 같이 하는 이유와 매번 어깨를 다시 확인하는 까닭](https://www.xn--oy2bo50abofzya69ew4d.com/column/shoulder-injection-manual/): 팔이 올라가지 않는 어깨 통증에서 초음파 확인과 1:1 도수치료를 병행하는 진료 기준을 박광호 원장이 직접 설명합니다.
+- [평택 목디스크, C-arm 신경차단술은 ‘뼈주사’와 무엇이 다른지 4단계로 설명합니다](https://www.xn--oy2bo50abofzya69ew4d.com/column/c-arm-nerve-block-steps/): 실시간 X-ray(C-arm) 영상으로 신경 위치를 확인하며 진행하는 신경차단술의 원리와 시술 전 확인 사항을 정리했습니다.
+- [물리치료와 체외충격파로 충분한지, 주사까지 필요한지는 무엇을 보고 정할까요](https://www.xn--oy2bo50abofzya69ew4d.com/column/eswt-vs-injection-criteria/): 무조건 주사를 권하지 않고 증상과 초음파 소견에 따라 단계별 비수술 치료를 결정하는 기준을 안내합니다.
+- [러닝하다 족저근막염을 겪어 본 의사가 다시 뛰기 전에 같이 확인하는 것들](https://www.xn--oy2bo50abofzya69ew4d.com/column/running-plantar-fasciitis/): 직접 달리고 운동하는 박광호 원장이 아침 첫발 뒤꿈치 통증의 원인과 안전한 운동 복귀 기준을 쉽게 풀어드립니다.
+- [처음 오시면 접수부터 치료실까지 거치는 6단계를 순서대로 안내합니다](https://www.xn--oy2bo50abofzya69ew4d.com/column/first-visit-6-steps/): 처음 내원하시는 환자분이 당황하지 않도록 접수·문진·영상검사·진단·치료까지 전 과정을 순서대로 소개합니다.
+
 ## Optional
 - [llms-full.txt](https://www.xn--oy2bo50abofzya69ew4d.com/llms-full.txt)
