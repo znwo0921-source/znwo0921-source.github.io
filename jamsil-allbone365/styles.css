@@ -286,7 +286,7 @@ body.light-header .site-header .lang-switch { background: var(--tint); border-co
 /* ── S&B Floating Pill Capsule (Sky-to-Navy Gradient + White Circular Icon Badges) ── */
 .float-dock {
   position: fixed;
-  right: 18px;
+  right: 14px;
   top: 52%;
   transform: translateY(-50%);
   z-index: 54;
@@ -1264,7 +1264,7 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 .mob-bar svg { width: 18px; height: 18px; }
 
 /* ── RESPONSIVE ── */
-@media (max-width: 1340px) { .float-dock { display: none; } }
+@media (max-width: 1360px) { .float-dock { display: none; } }
 @media (max-width: 1120px) {
   .gnb { display: none; }
   .mobile-menu-btn { display: inline-flex; }
