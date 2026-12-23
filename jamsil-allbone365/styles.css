@@ -20,31 +20,45 @@
   --max-w: 1140px;
   --util-h: 44px;
   --header-h: 76px;
+  --font-display: "Plus Jakarta Sans", "SUIT Variable", "Pretendard Variable", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-num: "Plus Jakarta Sans", "SUIT Variable", "Pretendard Variable", sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-family: var(--font-body);
   font-size: 16.5px;
-  line-height: 1.72;
+  font-weight: 400;
+  line-height: 1.74;
   color: var(--ink);
   background: var(--white);
   word-break: keep-all;
   overflow-wrap: break-word;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 html[lang="zh-Hans"] body {
-  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Pretendard Variable", sans-serif;
+  font-family: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   word-break: normal;
 }
-html[lang="en"] body { word-break: normal; }
+html[lang="en"] body {
+  font-family: "Plus Jakarta Sans", "Pretendard Variable", -apple-system, sans-serif;
+  word-break: normal;
+}
+h1, h2, h3, h4, .gnb-link, .btn, .skp-pill-btn, .ftab, .cat-link, .def-label {
+  font-family: var(--font-display);
+}
+html[lang="zh-Hans"] h1, html[lang="zh-Hans"] h2, html[lang="zh-Hans"] h3, html[lang="zh-Hans"] .def-label {
+  font-family: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+}
 a { color: inherit; text-decoration: none; }
 img { max-width: 100%; display: block; }
 button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
-.num { font-variant-numeric: tabular-nums; }
+.num { font-family: var(--font-num); font-variant-numeric: tabular-nums; letter-spacing: -0.015em; }
 .wrap { width: 100%; max-width: var(--max-w); margin: 0 auto; padding-inline: clamp(20px, 4vw, 36px); }
 
 /* ── Calm Editorial Scroll Reveal Motion ── */
@@ -375,25 +389,26 @@ body.light-header .site-header .lang-switch { background: var(--tint); border-co
 }
 .hero-wm {
   position: absolute; right: clamp(20px, 6vw, 110px); bottom: 92px;
-  font-size: clamp(140px, 22vw, 290px); font-weight: 800; line-height: 0.86; letter-spacing: -0.05em;
+  font-family: var(--font-num);
+  font-size: clamp(140px, 22vw, 290px); font-weight: 700; line-height: 0.86; letter-spacing: -0.055em;
   color: rgba(255, 255, 255, 0.055); pointer-events: none; user-select: none; z-index: 1;
 }
 .hero-main { position: relative; z-index: 2; padding-block: clamp(30px, 4.5vw, 58px); }
 .hero-copy { max-width: 800px; }
 .eyebrow {
-  display: inline-block; font-size: 13.5px; font-weight: 700; letter-spacing: 0.05em;
-  color: #93D2FA; text-transform: uppercase; margin-bottom: 14px;
+  display: inline-block; font-family: var(--font-num); font-size: 13px; font-weight: 700; letter-spacing: 0.06em;
+  color: #93D2FA; text-transform: uppercase; margin-bottom: 16px;
 }
 .eyebrow.dark { color: var(--sky); }
 .hero h1 {
-  margin: 0; font-size: clamp(32px, 4.2vw, 54px); font-weight: 800;
-  line-height: 1.22; letter-spacing: -0.03em; color: #FFFFFF;
+  margin: 0; font-size: clamp(34px, 4.2vw, 54px); font-weight: 700;
+  line-height: 1.28; letter-spacing: -0.032em; color: #FFFFFF;
 }
-html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.18; }
+html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.2; font-weight: 700; }
 .hero h1 .hl-line { color: #93D2FA; }
 .hero-lead {
-  margin: 22px 0 0; font-size: clamp(16.5px, 1.4vw, 19px); line-height: 1.68;
-  color: rgba(255, 255, 255, 0.88); max-width: 620px;
+  margin: 22px 0 0; font-size: clamp(16.5px, 1.38vw, 18.5px); font-weight: 400; line-height: 1.72;
+  color: rgba(255, 255, 255, 0.86); max-width: 620px;
 }
 .hero-meta {
   display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 22px;
@@ -449,8 +464,8 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 .sec-head { margin-bottom: clamp(32px, 4vw, 48px); }
 .sec-head.center { text-align: center; max-width: 760px; margin-inline: auto; }
 .sec-head.row { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-.sec-title { margin: 0; font-size: clamp(28px, 3.2vw, 42px); font-weight: 700; line-height: 1.26; letter-spacing: -0.025em; }
-.sec-lead { margin: 14px 0 0; font-size: 17px; line-height: 1.68; color: var(--mute); max-width: 680px; }
+.sec-title { margin: 0; font-size: clamp(28px, 3.1vw, 40px); font-weight: 700; line-height: 1.32; letter-spacing: -0.028em; }
+.sec-lead { margin: 14px 0 0; font-size: 16.5px; font-weight: 400; line-height: 1.72; color: var(--mute); max-width: 680px; }
 .sec-head.center .sec-lead { margin-inline: auto; }
 .sec-dark .sec-lead, .sec-deep .sec-lead { color: rgba(255, 255, 255, 0.78); }
 
@@ -600,10 +615,10 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 .skp-doc-sec { background: #FFFFFF; padding-block: clamp(88px, 8.5vw, 120px); }
 .skp-doc-center { text-align: center; max-width: 700px; margin: 0 auto 60px; }
 .skp-doc-center h2 {
-  margin: 0 0 16px; font-size: clamp(30px, 3.6vw, 46px); font-weight: 800;
-  line-height: 1.28; letter-spacing: -0.03em; color: var(--navy);
+  margin: 0 0 18px; font-size: clamp(30px, 3.4vw, 44px); font-weight: 700;
+  line-height: 1.34; letter-spacing: -0.03em; color: var(--navy);
 }
-.skp-doc-center p { margin: 0 0 26px; font-size: 17.5px; font-weight: 500; color: var(--ink-sub); line-height: 1.68; }
+.skp-doc-center p { margin: 0 0 28px; font-size: 17px; font-weight: 400; color: var(--ink-sub); line-height: 1.72; }
 .skp-pill-btn {
   display: inline-flex; align-items: center; gap: 10px;
   padding: 12px 30px; border-radius: 999px;
@@ -665,9 +680,9 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 }
 .skp-doc-badge svg { width: 14px; height: 14px; flex-shrink: 0; }
 .skp-doc-name {
-  margin: 0; font-size: clamp(25px, 2.4vw, 31px); font-weight: 800; color: var(--navy); letter-spacing: -0.025em;
+  margin: 0; font-size: clamp(25px, 2.3vw, 30px); font-weight: 700; color: var(--navy); letter-spacing: -0.025em;
 }
-.skp-doc-name small { font-size: 16.5px; font-weight: 600; color: var(--mute); margin-left: 6px; }
+.skp-doc-name small { font-size: 15.5px; font-weight: 500; color: var(--mute); margin-left: 6px; }
 .skp-doc-spec { margin: 6px 0 0; font-size: 15px; font-weight: 700; color: var(--sky); }
 .skp-doc-quote {
   margin: 14px 0 0; font-size: 15.5px; line-height: 1.66; color: var(--ink-sub); max-width: 410px;
@@ -859,7 +874,7 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
   background: var(--sky-soft); padding: 5px 13px; border-radius: 999px; margin-bottom: 16px;
 }
 .yt-editorial h2 {
-  margin: 0; font-size: clamp(32px, 3.6vw, 48px); font-weight: 800; line-height: 1.24; letter-spacing: -0.03em; color: var(--ink);
+  margin: 0; font-size: clamp(30px, 3.4vw, 46px); font-weight: 700; line-height: 1.3; letter-spacing: -0.03em; color: var(--ink);
 }
 .yt-editorial h2 .yt-blue { color: var(--sky-bright); display: block; }
 .yt-editorial p { margin: 18px 0 30px; font-size: 16.5px; line-height: 1.72; color: var(--ink-sub); }
@@ -883,7 +898,7 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 .hours-card {
   background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 32px;
 }
-.big-clock { font-size: clamp(38px, 4.6vw, 56px); font-weight: 800; color: var(--navy); line-height: 1.08; letter-spacing: -0.03em; margin-top: 10px; }
+.big-clock { font-family: var(--font-num); font-size: clamp(38px, 4.4vw, 54px); font-weight: 700; color: var(--navy); line-height: 1.08; letter-spacing: -0.035em; margin-top: 10px; }
 .hours-table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 15.5px; }
 .hours-table td { padding: 11px 0; border-bottom: 1px solid var(--line); }
 .hours-table td:last-child { text-align: right; font-weight: 700; color: var(--navy); }
@@ -907,7 +922,7 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 }
 .lm-head { text-align: center; padding: 26px 24px 18px; }
 .lm-head small { display: block; font-size: 16px; font-weight: 600; color: rgba(255, 255, 255, 0.9); }
-.lm-head h3 { margin: 4px 0 0; font-size: clamp(24px, 2.5vw, 32px); font-weight: 800; letter-spacing: -0.02em; }
+.lm-head h3 { margin: 4px 0 0; font-size: clamp(24px, 2.4vw, 31px); font-weight: 700; letter-spacing: -0.025em; }
 .lm-addr-strip {
   margin: 0 24px;
   background: #081838;
@@ -947,8 +962,8 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 .sub-hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.95fr); gap: clamp(28px, 4.5vw, 56px); align-items: center; }
 .crumb { font-size: 13.5px; color: rgba(255, 255, 255, 0.72); margin-bottom: 14px; }
 .crumb a:hover { color: #FFFFFF; text-decoration: underline; }
-.sub-hero h1 { margin: 0; font-size: clamp(30px, 3.8vw, 46px); font-weight: 800; line-height: 1.24; letter-spacing: -0.025em; }
-.sub-hero .sub-lead { margin: 18px 0 0; font-size: 16.5px; line-height: 1.7; color: rgba(255, 255, 255, 0.86); }
+.sub-hero h1 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); font-weight: 700; line-height: 1.3; letter-spacing: -0.03em; }
+.sub-hero .sub-lead { margin: 18px 0 0; font-size: 16.5px; font-weight: 400; line-height: 1.74; color: rgba(255, 255, 255, 0.86); }
 .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
 .chip {
   padding: 6px 13px; border-radius: 999px;
@@ -978,9 +993,9 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
   align-items: center;
 }
 .def-label {
-  font-size: clamp(28px, 3.2vw, 40px);
-  font-weight: 800;
-  line-height: 1.24;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1.3;
   letter-spacing: -0.03em;
   background: linear-gradient(90deg, #0B1F4A 0%, #0E7AC4 100%);
   -webkit-background-clip: text;
@@ -990,10 +1005,10 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 }
 .def-body {
   margin: 0;
-  font-size: clamp(17.5px, 1.5vw, 20px);
-  line-height: 1.78;
+  font-size: clamp(17px, 1.45vw, 19.5px);
+  line-height: 1.82;
   color: var(--ink);
-  font-weight: 500;
+  font-weight: 400;
 }
 
 /* Individual Condition / Procedure Detail Page Visuals & Interactive Self-Check Checklist */
