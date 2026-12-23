@@ -1290,7 +1290,7 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.2
   .two-col-cards, .visit-grid, .fee-grid, .sub-hero-grid, .col-article-wrap, .yt-split, .def-grid, .cond-sym-grid { grid-template-columns: 1fr; }
   .related-cond-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .yt-editorial { text-align: left; }
-  .col-side-card { position: static; }
+  .col-side-card, .cond-photo-box { position: static; }
   .cat-card { grid-template-columns: 1fr; }
 }
 @media (max-width: 900px) {
@@ -1299,6 +1299,7 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.2
   .showcase { grid-template-columns: 1fr; }
   .showcase.rev .sc-media { order: 0; }
   .skp-stage-grid, .cards-3, .allbone-tri, .col-grid, .steps-grid, .split-2, .spec-grid, .yt-sub-row { grid-template-columns: 1fr; }
+  .skp-doc-col[data-doc="kim"] { order: -1; transition-delay: 0s; }
   .util-status-dock { padding: 0 12px; }
   .util-status { font-size: 12px; }
   .hero { min-height: auto; }
