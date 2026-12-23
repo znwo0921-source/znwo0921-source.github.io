@@ -439,45 +439,6 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 .pillar-title { font-size: 18px; font-weight: 700; color: #FFFFFF; margin: 0 0 6px; }
 .pillar-desc { margin: 0; font-size: 14px; line-height: 1.56; color: rgba(255, 255, 255, 0.76); }
 
-/* ── Official Government & Society Credentials Ribbon (Taegeuk Mark + Seals) ── */
-.cred-strip {
-  background: var(--white);
-  border-bottom: 1px solid var(--line);
-  padding-block: 24px;
-}
-.cred-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 14px;
-}
-.cred-card {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 13px 14px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--line);
-  background: #FAFBFD;
-  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-}
-.cred-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--sky);
-  box-shadow: 0 10px 24px rgba(11, 31, 74, 0.08);
-}
-.cred-emblem {
-  width: 40px; height: 40px;
-  border-radius: 50%;
-  background: #FFFFFF;
-  border: 1px solid var(--line);
-  display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0;
-  box-shadow: 0 3px 8px rgba(11, 31, 74, 0.06);
-}
-.cred-emblem svg { width: 26px; height: 26px; }
-.cred-meta small { display: block; font-size: 11.5px; font-weight: 700; color: var(--sky); line-height: 1.25; }
-.cred-meta strong { display: block; font-size: 13.5px; font-weight: 700; color: var(--navy); line-height: 1.35; margin-top: 2px; }
-
 /* ── SECTIONS ── */
 .sec { padding-block: clamp(72px, 7.5vw, 108px); }
 .sec-white { background: var(--white); color: var(--ink); }
@@ -593,17 +554,32 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 .cat-sublbl { font-size: 13.5px; font-weight: 700; color: var(--navy); margin: 14px 0 8px; }
 .tag-cloud { display: flex; flex-wrap: wrap; gap: 7px; }
 .d-tag {
+  display: inline-flex; align-items: center; gap: 5px;
   font-size: 14px; font-weight: 500; color: var(--ink-sub);
   background: var(--tint); border: 1px solid var(--line);
-  padding: 5px 12px; border-radius: 6px;
-  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+  padding: 6px 13px; border-radius: 7px; cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
 }
-.d-tag:hover { background: var(--sky-soft); border-color: var(--sky); color: var(--navy); }
+.d-tag:hover {
+  background: var(--navy); border-color: var(--navy); color: #FFFFFF;
+  transform: translateY(-2px); box-shadow: 0 6px 16px rgba(11, 31, 74, 0.14);
+}
 .p-tag {
+  display: inline-flex; align-items: center; gap: 5px;
   font-size: 14px; font-weight: 600; color: var(--navy);
   background: var(--sky-soft); border: 1px solid #C6E0F7;
-  padding: 5px 12px; border-radius: 6px;
+  padding: 6px 13px; border-radius: 7px; cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
 }
+.p-tag:hover {
+  background: var(--sky); border-color: var(--sky); color: #FFFFFF;
+  transform: translateY(-2px); box-shadow: 0 6px 16px rgba(14, 122, 196, 0.22);
+}
+.tag-arr {
+  font-size: 14px; opacity: 0.45; line-height: 1;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+.d-tag:hover .tag-arr, .p-tag:hover .tag-arr { opacity: 1; transform: translateX(2px); }
 
 /* ── Brand Manifesto Band ── */
 .manifesto { text-align: center; position: relative; overflow: hidden; }
@@ -1020,6 +996,75 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
   font-weight: 500;
 }
 
+/* Individual Condition / Procedure Detail Page Visuals & Checklist */
+.cond-sym-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(28px, 4.5vw, 56px);
+  align-items: center;
+}
+.cond-photo-box {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #FFFFFF;
+  aspect-ratio: 4 / 3;
+  display: flex; align-items: center; justify-content: center;
+  cursor: zoom-in;
+  box-shadow: 0 14px 36px rgba(11, 31, 74, 0.08);
+}
+.cond-photo-box img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.cond-photo-box.white-stage { padding: 24px; }
+.cond-photo-box.white-stage img { object-fit: contain; }
+.cond-photo-box:hover img { transform: scale(1.06); }
+
+.sym-list {
+  list-style: none; padding: 0; margin: 22px 0 0;
+  display: grid; gap: 12px;
+}
+.sym-list li {
+  display: flex; align-items: flex-start; gap: 13px;
+  padding: 15px 18px;
+  border-radius: var(--radius-md);
+  background: var(--white);
+  border: 1px solid var(--line);
+  font-size: 16px; line-height: 1.58; color: var(--ink); font-weight: 500;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.sym-list li:hover { border-color: var(--sky); transform: translateX(4px); }
+.sym-check {
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--sky-soft); color: var(--sky);
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 800; flex-shrink: 0; margin-top: 2px;
+}
+.related-cond-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.rel-cond-card {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  background: var(--white);
+  border: 1px solid var(--line);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.rel-cond-card:hover {
+  border-color: var(--sky); transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(11, 31, 74, 0.08);
+}
+.rel-cond-card strong { font-size: 17px; font-weight: 700; color: var(--navy); line-height: 1.35; }
+.rel-cond-card p {
+  margin: 0; font-size: 14px; line-height: 1.58; color: var(--mute);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.rel-cond-card span { font-size: 13.5px; font-weight: 700; color: var(--sky); }
+
 /* Sub-page Cards, Steps, Split, Fees, Columns */
 .cards-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .info-card {
@@ -1156,12 +1201,12 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 @media (max-width: 1120px) {
   .gnb { display: none; }
   .mobile-menu-btn { display: inline-flex; }
-  .cred-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pillar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pillar-item { padding: 18px 16px; border-bottom: 1px solid rgba(255,255,255,0.1); }
   .pillar-item:nth-child(2n) { border-right: 0; }
   .space-grid, .equip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .two-col-cards, .visit-grid, .fee-grid, .sub-hero-grid, .col-article-wrap, .yt-split, .def-grid { grid-template-columns: 1fr; }
+  .two-col-cards, .visit-grid, .fee-grid, .sub-hero-grid, .col-article-wrap, .yt-split, .def-grid, .cond-sym-grid { grid-template-columns: 1fr; }
+  .related-cond-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .yt-editorial { text-align: left; }
   .col-side-card { position: static; }
   .cat-card { grid-template-columns: 1fr; }
@@ -1185,7 +1230,7 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.1
 }
 @media (max-width: 560px) {
   .wrap { padding-inline: 16px; }
-  .cred-grid { grid-template-columns: 1fr; }
+  .related-cond-grid { grid-template-columns: 1fr; }
   .pillar-grid { grid-template-columns: 1fr; }
   .pillar-item { border-right: 0; padding-inline: 0; }
   .hours-card { padding: 22px 18px; }
