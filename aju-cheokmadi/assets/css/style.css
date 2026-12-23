@@ -34,7 +34,7 @@ section[id]{scroll-margin-top:86px}
 .is-home .gc-header:not(.is-scrolled) .gc-logo img{filter:brightness(0) invert(1)}
 .gc-nav{display:flex;align-items:center;gap:4px;height:100%}
 .gc-nav-item{position:relative;height:100%;display:flex;align-items:center}
-.gc-nav-link{padding:0 18px;font-size:15.5px;font-weight:700;color:var(--navy);white-space:nowrap;transition:color .16s}
+.gc-nav-link{padding:0 14px;font-size:15px;font-weight:700;color:var(--navy);white-space:nowrap;transition:color .16s}
 .is-home .gc-header:not(.is-scrolled) .gc-nav-link{color:#fff}
 .gc-nav-item:hover .gc-nav-link{color:var(--teal-ink)}
 .is-home .gc-header:not(.is-scrolled) .gc-nav-item:hover .gc-nav-link{color:var(--teal-bright)}
@@ -81,14 +81,14 @@ section[id]{scroll-margin-top:86px}
 .btn-line{background:#fff;color:var(--navy);border-color:var(--line)}
 .btn-line:hover{border-color:var(--teal);background:var(--teal-tint)}
 
-/* 4-Column Bottom Clinic Bar */
+/* 5-Column Bottom Clinic Bar */
 .gc-hero-bar{position:absolute;left:0;right:0;bottom:0;z-index:4;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-top:3px solid var(--teal)}
-.gc-hero-bar-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-.gc-hero-tile{padding:24px 26px;border-right:1px solid var(--line);color:var(--navy);transition:.2s;display:flex;flex-direction:column;justify-content:space-between}
+.gc-hero-bar-grid{display:grid;grid-template-columns:repeat(5,1fr)}
+.gc-hero-tile{padding:22px 20px;border-right:1px solid var(--line);color:var(--navy);transition:.2s;display:flex;flex-direction:column;justify-content:space-between}
 .gc-hero-tile:last-child{border-right:0}
 .gc-hero-tile:hover{background:var(--navy);color:#fff}
-.gc-hero-tile strong{font-size:22px;font-weight:800;display:block;margin-bottom:6px;letter-spacing:-0.025em}
-.gc-hero-tile span{font-size:14.5px;color:var(--muted)}
+.gc-hero-tile strong{font-size:20px;font-weight:800;display:block;margin-bottom:6px;letter-spacing:-0.025em}
+.gc-hero-tile span{font-size:13.8px;color:var(--muted)}
 .gc-hero-tile:hover span{color:#D4E6E9}
 
 /* ── Brand Slogan Philosophy Strip (Repeat Slogan Exposure) ── */
@@ -116,7 +116,7 @@ section[id]{scroll-margin-top:86px}
 .gc-card-track{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .gc-clinic-card{background:#fff;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
 .gc-clinic-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(20,44,82,.1);border-color:var(--teal)}
-.gc-clinic-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.gc-clinic-card img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 20%}
 .gc-clinic-card-body{padding:24px;display:flex;flex-direction:column;flex:1}
 .gc-clinic-card-body h3{font-size:23px;font-weight:800;margin-bottom:10px;color:var(--navy)}
 .gc-clinic-card-body p{margin:0 0 16px;color:var(--muted);font-size:14.5px;line-height:1.7}
@@ -156,6 +156,31 @@ section[id]{scroll-margin-top:86px}
 .gc-eq-cat{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--teal-ink);background:var(--teal-tint);padding:3px 10px;border-radius:999px;margin-bottom:10px}
 .gc-eq-body h3{font-size:17.5px;font-weight:800;color:var(--navy);margin:0 0 8px;line-height:1.35}
 .gc-eq-body p{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
+
+/* ── S04B: Bone Health Showcase (소아 성장검사 & 골다공증 클리닉) ── */
+.gc-bone-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:34px}
+.gc-bone-head h2{font-size:clamp(28px,3.2vw,40px);font-weight:800;color:var(--navy);line-height:1.28}
+.gc-bone-head p{margin:0;color:var(--muted);max-width:460px;font-size:15.5px}
+.gc-bone-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.gc-bone-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);display:flex;flex-direction:column;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
+.gc-bone-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(20,44,82,.1);border-color:var(--navy)}
+.gc-bone-top{display:grid;grid-template-columns:1fr 168px;gap:20px;align-items:center;padding:28px 28px 22px;border-bottom:1px solid #EEF3F5;background:linear-gradient(135deg,#fff 0%,var(--teal-tint) 100%)}
+.gc-bone-badge{display:inline-block;padding:4px 11px;background:var(--navy);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.08em;margin-bottom:12px}
+.gc-bone-top h3{font-size:24px;font-weight:800;color:var(--navy);margin:0 0 8px;line-height:1.3}
+.gc-bone-top p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.65}
+.gc-bone-eq-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;aspect-ratio:4/3;display:grid;place-items:center}
+.gc-bone-eq-box img{max-height:112px;max-width:100%;width:auto;height:auto;object-fit:contain}
+.gc-bone-body{padding:24px 28px 28px;display:flex;flex-direction:column;flex:1}
+.gc-bone-list{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+.gc-bone-list li{position:relative;padding-left:18px;font-size:14.8px;color:#2E3A46;line-height:1.6}
+.gc-bone-list li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;background:var(--teal);border-radius:50%}
+.gc-bone-foot{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid #EEF3F5}
+.gc-bone-equip-tag{font-size:13px;font-weight:700;color:var(--teal-ink)}
+.bone-eq-inline{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);padding:20px 24px;margin:24px 0}
+.bone-eq-inline .eq-img{background:#fff;border:1px solid #EEF3F5;border-radius:10px;padding:14px;aspect-ratio:4/3;display:grid;place-items:center}
+.bone-eq-inline .eq-img img{max-height:130px;max-width:100%;object-fit:contain}
+.bone-eq-inline h3{font-size:18.5px;color:var(--navy);margin:0 0 8px}
+.bone-eq-inline p{margin:0;font-size:14.8px;color:var(--muted)}
 
 /* ── S05: Dark Navy "원장이 직접 설명합니다" YouTube 섹션 ── */
 .ad-video-sec{background:var(--video-bg);color:#E5E7EB;padding:120px 0}
@@ -280,17 +305,19 @@ tr.is-closed td{color:#b4513c;font-weight:600}
 @media(max-width:1120px){
   .gc-nav,.gc-status,.gc-quick{display:none}
   .gc-menu-btn{display:grid}
-  .gc-split-carousel,.gc-doc-grid,.gc-ft-grid,.gc-pillars{grid-template-columns:1fr}
+  .gc-split-carousel,.gc-doc-grid,.gc-ft-grid,.gc-pillars,.gc-bone-grid{grid-template-columns:1fr}
   .gc-card-track,.ad-video-grid,.gc-col-grid{grid-template-columns:repeat(2,1fr)}
   .gc-item-grid,.gc-eq-grid{grid-template-columns:repeat(2,1fr)}
   .gc-hero-bar-grid{grid-template-columns:repeat(2,1fr)}
+  .gc-hero-bar-grid .gc-hero-tile:last-child:nth-child(odd){grid-column:span 2;border-right:0;border-top:1px solid var(--line)}
 }
 @media(max-width:720px){
   .wrap{width:calc(100% - 32px)}
   .gc-hero{padding:calc(var(--header-h) + 36px) 0 48px;min-height:auto;background-position:74% top}
   .gc-hero h1{font-size:clamp(30px,7.6vw,38px)}
   .gc-hero-bar{position:static;margin-top:32px}
-  .gc-card-track,.ad-video-grid,.gc-item-grid,.gc-eq-grid,.gc-col-grid,.gc-bio-cols,.gc-hero-bar-grid{grid-template-columns:1fr}
+  .gc-card-track,.ad-video-grid,.gc-item-grid,.gc-eq-grid,.gc-col-grid,.gc-bio-cols,.gc-hero-bar-grid,.gc-bone-top,.bone-eq-inline{grid-template-columns:1fr}
+  .gc-hero-bar-grid .gc-hero-tile:last-child:nth-child(odd){grid-column:auto}
   .gc-sec,.ad-video-sec{padding:60px 0}
   .gc-mob-bar{display:grid}
   body{padding-bottom:60px}
