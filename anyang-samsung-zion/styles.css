@@ -202,21 +202,23 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 }
 .hero-bg-photo {
   position: absolute;
-  inset: 0;
-  width: 100%;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: auto;
+  width: 74%;
   height: 100%;
   object-fit: cover;
-  object-position: 66% 48%;
+  object-position: 54% 48%;
   z-index: 0;
-  transform: scale(1.01);
 }
 .hero-scrim {
   position: absolute;
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(96deg, rgba(6, 17, 34, 0.92) 0%, rgba(7, 22, 44, 0.80) 40%, rgba(7, 24, 48, 0.42) 66%, rgba(6, 17, 34, 0.16) 100%),
-    linear-gradient(180deg, rgba(6, 17, 34, 0.25) 0%, rgba(6, 17, 34, 0.0) 35%, rgba(6, 17, 34, 0.48) 100%);
+    linear-gradient(90deg, #071527 0%, #071527 25%, rgba(7, 21, 39, 0.94) 37%, rgba(7, 21, 39, 0.62) 52%, rgba(7, 21, 39, 0.16) 72%, rgba(7, 21, 39, 0.08) 100%),
+    linear-gradient(180deg, rgba(7, 21, 39, 0.24) 0%, rgba(7, 21, 39, 0.0) 32%, rgba(7, 21, 39, 0.45) 100%);
 }
 .hero-split {
   position: relative;
@@ -863,6 +865,8 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 @media (max-width: 900px) {
   .mob-bar { display: grid; }
   body { padding-bottom: 60px; }
+  .hero-bg-photo { width: 100%; left: 0; opacity: 0.42; object-position: center 44%; }
+  .hero-scrim { background: linear-gradient(180deg, rgba(7, 21, 39, 0.72) 0%, rgba(7, 21, 39, 0.84) 100%); }
   .hero-facts, .doc-career-cols, .cards-3, .steps-grid, .split-2, .dir-link-grid, .yt-sub-row { grid-template-columns: 1fr; }
   .std-row { grid-template-columns: 1fr; gap: 6px; }
   .hd-logo img { height: 34px; }
