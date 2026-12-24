@@ -37,10 +37,28 @@ body {
   background: var(--white);
   word-break: keep-all;
   overflow-wrap: break-word;
+  line-break: strict;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
+html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] h3, html[lang="ko"] h4,
+html[lang="ko"] .sc-title, html[lang="ko"] .sec-title, html[lang="ko"] .pillar-title,
+html[lang="ko"] .spec-card strong, html[lang="ko"] .equip-card h3, html[lang="ko"] .info-card h3,
+html[lang="ko"] .step-box h3, html[lang="ko"] .split-box h3, html[lang="ko"] .cat-title,
+html[lang="ko"] .def-label, html[lang="ko"] .manifesto-quote {
+  word-break: keep-all;
+  text-wrap: balance;
+}
+html[lang="ko"] p, html[lang="ko"] li, html[lang="ko"] summary,
+html[lang="ko"] .sc-text, html[lang="ko"] .sc-res-msg, html[lang="ko"] .equip-card p,
+html[lang="ko"] .spec-card span, html[lang="ko"] .info-card p, html[lang="ko"] .step-box p,
+html[lang="ko"] .split-box p, html[lang="ko"] .faq-ans, html[lang="ko"] .def-body,
+html[lang="ko"] .hero-lead, html[lang="ko"] .sec-lead, html[lang="ko"] .sc-body {
+  word-break: keep-all;
+  text-wrap: pretty;
+}
+.nw { white-space: nowrap; }
 html[lang="zh-Hans"] body {
   font-family: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   word-break: normal;
@@ -769,7 +787,7 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.2
 .equip-card .eq-body { padding: 18px 20px 22px; display: flex; flex-direction: column; flex: 1; }
 .equip-card small { display: block; font-size: 12px; font-weight: 700; color: var(--sky); margin-bottom: 5px; }
 .equip-card h3 { margin: 0; font-size: 17px; font-weight: 700; color: var(--navy); line-height: 1.34; }
-.equip-card p { margin: 8px 0 0; font-size: 14px; line-height: 1.58; color: var(--ink-sub); }
+.equip-card p { margin: 8px 0 0; font-size: 14px; line-height: 1.58; color: var(--ink-sub); white-space: pre-line; }
 
 /* ── FAQ Accordion ── */
 .faq-list { display: grid; gap: 12px; max-width: 960px; }
@@ -1114,7 +1132,8 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.2
 .sc-result[data-level="urgent"] .sc-level-pill { background: #FEE2E2; color: #B91C1C; }
 .sc-count { font-size: 14px; font-weight: 700; color: var(--mute); }
 .sc-res-msg {
-  margin: 12px 0 0; font-size: 15.5px; line-height: 1.64; color: var(--ink-sub); font-weight: 500;
+  margin: 12px 0 0; font-size: 15.5px; line-height: 1.66; color: var(--ink-sub); font-weight: 500;
+  white-space: pre-line;
 }
 .sc-res-cta {
   display: none; margin-top: 16px; gap: 10px; flex-wrap: wrap;
