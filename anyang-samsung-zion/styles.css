@@ -21,6 +21,7 @@
   --r-sm: 8px;
   --r-md: 14px;
   --r-lg: 20px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --max-w: 1180px;
   --header-h: 82px;
   --font-display: "Plus Jakarta Sans", "SUIT Variable", "Pretendard Variable", -apple-system, sans-serif;
@@ -55,14 +56,113 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 .num { font-family: var(--font-display); font-variant-numeric: tabular-nums; letter-spacing: -0.015em; }
 .wrap { width: 100%; max-width: var(--max-w); margin: 0 auto; padding-inline: clamp(20px, 4vw, 40px); }
 
-/* ── Calm Editorial Reveal ── */
+/* ── Slow Editorial Scroll-Reveal & Staggered Text Rise (Composite-Only: transform + opacity) ── */
 .reveal {
-  opacity: 0; transform: translateY(16px);
-  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 0;
+  transform: translateY(34px);
+  transition: opacity 0.85s var(--ease-out), transform 0.85s var(--ease-out);
 }
-.reveal.in { opacity: 1; transform: translateY(0); }
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered Heading -> Lead -> Action rise inside every section header */
+.sec-head.reveal {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+.sec-head.reveal .sec-title,
+.sec-head.reveal .sec-lead,
+.sec-head.reveal > .btn,
+.sec-head.reveal > .filter-tabs {
+  opacity: 0;
+  transform: translateY(34px);
+  transition: opacity 0.88s var(--ease-out), transform 0.88s var(--ease-out);
+}
+.sec-head.reveal .sec-lead {
+  transform: translateY(28px);
+  transition-delay: 0.13s;
+}
+.sec-head.reveal > .btn,
+.sec-head.reveal > .filter-tabs {
+  transform: translateY(22px);
+  transition-delay: 0.22s;
+}
+.sec-head.reveal.in .sec-title,
+.sec-head.reveal.in .sec-lead,
+.sec-head.reveal.in > .btn,
+.sec-head.reveal.in > .filter-tabs {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered rise inside sticky text columns (Standards, FAQ, YouTube Editorial) */
+.std-sticky.reveal > *,
+.faq-aside.reveal > *,
+.yt-editorial.reveal > * {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.85s var(--ease-out), transform 0.85s var(--ease-out);
+}
+.std-sticky.reveal,
+.faq-aside.reveal,
+.yt-editorial.reveal {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+.std-sticky.reveal > *:nth-child(2),
+.faq-aside.reveal > *:nth-child(2),
+.yt-editorial.reveal > *:nth-child(2) { transition-delay: 0.12s; }
+.std-sticky.reveal > *:nth-child(3),
+.faq-aside.reveal > *:nth-child(3),
+.yt-editorial.reveal > *:nth-child(3) { transition-delay: 0.22s; }
+.std-sticky.reveal > *:nth-child(4),
+.yt-editorial.reveal > *:nth-child(4) { transition-delay: 0.30s; }
+.std-sticky.reveal.in > *,
+.faq-aside.reveal.in > *,
+.yt-editorial.reveal.in > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle Stagger on Sibling Cards (Equipment, Mosaic, Columns) */
+.eq-grid .eq-card.reveal:nth-child(4n+2),
+.mosaic-grid .mos-card.reveal:nth-child(3n+2) { transition-delay: 0.08s; }
+.eq-grid .eq-card.reveal:nth-child(4n+3),
+.mosaic-grid .mos-card.reveal:nth-child(3n+3) { transition-delay: 0.16s; }
+.eq-grid .eq-card.reveal:nth-child(4n+4) { transition-delay: 0.24s; }
+
+/* Hero Initial Staggered Upward Entrance */
+@keyframes heroRise {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-split > * {
+  animation: heroRise 0.82s var(--ease-out) both;
+}
+.hero-split > *:nth-child(1) { animation-delay: 0.04s; }
+.hero-split > *:nth-child(2) { animation-delay: 0.14s; }
+.hero-split > *:nth-child(3) { animation-delay: 0.24s; }
+.hero-split > *:nth-child(4) { animation-delay: 0.34s; }
+.hero-split > *:nth-child(5) { animation-delay: 0.44s; }
+
 @media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .reveal,
+  .sec-head.reveal .sec-title,
+  .sec-head.reveal .sec-lead,
+  .sec-head.reveal > .btn,
+  .sec-head.reveal > .filter-tabs,
+  .std-sticky.reveal > *,
+  .faq-aside.reveal > *,
+  .yt-editorial.reveal > * {
+    transform: none !important;
+    transition: opacity 0.25s ease !important;
+    transition-delay: 0s !important;
+  }
+  .hero-split > * { animation: none !important; opacity: 1 !important; transform: none !important; }
 }
 
 /* ── Single-Row Clean Architectural Header (No Marquee, No Dark Glass) ── */
