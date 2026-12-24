@@ -29,7 +29,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
 ::selection { background: var(--cobalt); color: #FFFFFF; }
 body {
   margin: 0;
@@ -209,8 +209,8 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 
 .hd-right { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
 .live-pill {
-  display: inline-flex; align-items: center; gap: 7px;
-  padding: 6px 12px; border-radius: 999px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  min-width: 162px; padding: 6px 12px; border-radius: 999px;
   background: var(--stone); border: 1px solid var(--line);
   font-size: 12.5px; font-weight: 600; color: var(--ink-sub); white-space: nowrap;
 }
