@@ -1,0 +1,75 @@
+# 안양삼성지온정형외과의원 (Anyang Samsung Zion Orthopedics Clinic)
+
+> 공식 슬로건: 프로 선수를 보던 기준 그대로, 어머니의 통증을 봅니다.
+> 지온(知ON): 의료 지식과 병의 원인에 대한 탐구를 늘 켜둔다는 뜻
+
+## 핵심 정보
+- 주소: 경기도 안양시 만안구 안양로 297, 안양중부새마을금고 3층 (안양동) (지번: 경기도 안양시 만안구 안양동 676-214 안양중부새마을금고 3층)
+- 교통: 1호선 안양역 1번 출구 도보 약 5~8분, 안양역 지하상가 20번 출구 앞 새마을금고 사옥 3층
+- 주차: 신식 건물 지하 4층까지 넉넉한 주차 가능
+- 진료시간: 월, 목 09:00~20:00 (야간) / 화, 수, 금 09:00~19:00 / 토, 일, 공휴일 09:00~14:00 (주말 점심 없음) / 평일 점심 13:00~14:00
+- 전화: 031-447-7575 / FAX: 031-447-7576 / 사업자등록번호: 578-91-02173
+- 의료진: 이진호 대표원장 (정형외과 전문의, 전 두산베어스 팀닥터 2020~2021, 전 KLPGA 투어 주치의 2024) / 김명철 원장 (신경외과 전문의, 전 서울척병원 전임의)
+- 협력 병원: 중앙대학교광명병원, 강북삼성병원, 국제나은병원 (MRI 의뢰)
+- 네이버 예약: https://booking.naver.com/booking/13/bizes/1608446?theme=place&entry=pll&lang=ko&area=pll
+- 카카오톡 채널: https://pf.kakao.com/_YZbXX
+- 네이버 블로그: https://blog.naver.com/anyangsamsungzion
+- 유튜브 채널: https://www.youtube.com/channel/UCpxRpSamVqMmMcsqETKFAcg
+
+## 주요 진료 페이지
+- [병원 소개](https://znwo0921-source.github.io/anyang-samsung-zion/about/): 안양역 지하상가 20번 출구 앞 새마을금고 3층. 강북삼성병원 수련 정형외과 전문의 이진호 대표원장과 신경외과 전문의 김명철 원장이 365일 진료하는 안양삼성지온정형외과 소개.
+- [척추 클리닉](https://znwo0921-source.github.io/anyang-samsung-zion/spine/): 정형외과와 신경외과 전문의 2인 협진. 허리디스크, 목디스크, 척추관협착증, 만성요통과 다리 저림을 C-arm 실시간 영상유도 신경차단술과 비수술 재활로 치료합니다.
+- [관절 클리닉](https://znwo0921-source.github.io/anyang-samsung-zion/joint/): 견주관절 세부전공 정형외과 전문의 이진호 대표원장의 어깨(오십견, 회전근개, 석회화건염), 팔꿈치(테니스, 골프엘보), 손목, 무릎 관절염, 발목 정밀 진료.
+- [스포츠 손상 및 재활](https://znwo0921-source.github.io/anyang-samsung-zion/sports/): 전 두산베어스 프로야구 팀닥터(2020, 2021시즌), 전 KLPGA 투어 주치의(2024) 스포츠의학회 인증전문의의 스포츠 손상, 골절 및 수술 후 재활, 교통사고 후유증 진료.
+- [비수술 통증 클리닉](https://znwo0921-source.github.io/anyang-samsung-zion/nonsurgical/): 초음파 및 C-arm 실시간 영상 유도 주사, 자가혈 PRP 조직재생 주사, DUAL ACTIVE α 체외충격파, 1대1 도수치료, Cryo-Master, 아쿠아베드, 페인스크램블러 비수술 치료 안내.
+- [당일 수술 클리닉](https://znwo0921-source.github.io/anyang-samsung-zion/surgery/): 진단부터 수술, 재활까지 정형외과 전문의 이진호 대표원장이 직접 집도. 골절 금속고정, 열상 봉합, 손목터널증후군, 방아쇠수지, 양성종양 절제술 국소마취 당일 귀가.
+- [소아 및 외상 클리닉](https://znwo0921-source.github.io/anyang-samsung-zion/pediatric/): 주말과 공휴일에도 문 여는 안양역 365일 소아 외상 진료. 원내 모바일 CT와 초음파, 디지털 X-RAY로 아이 발목 접질림, 성장판 손상, 미세골절을 정확히 확인합니다.
+- [이용 안내 및 비급여](https://znwo0921-source.github.io/anyang-samsung-zion/guide/): 안양삼성지온정형외과 진료시간(월목 20시 야간, 주말/공휴일 14시), 안양역 지하상가 20번 출구 오시는 길, 지하 4층 주차 안내, 의료법 제45조 비급여 진료비 34항목 안내.
+
+## 개별 질환 및 시술, 수술 상세 가이드 (31종)
+- [허리디스크 (요추 추간판 탈출증)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/lumbar-disc/): 요추(허리뼈) 사이에서 충격을 흡수하는 추간판(디스크)이 뒤쪽으로 밀려 나오면서 다리로 내려가는 신경근을 압박해 허리 통증과 엉덩이, 허벅지, 종아리 저림을 유발하는 질환입니다. 정형외과와 신경외과 전문의가 신경 압박 위치를 정확히 감별해 비수술 치료부터 단계적으로 접근합니다.
+- [목디스크 (경추 추간판 탈출증)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/cervical-disc/): 경추(목뼈) 사이의 디스크가 탈출해 팔로 내려가는 신경을 압박하면서 뒷목 뻐근함, 날개뼈 안쪽 통증, 어깨와 팔, 손가락 저림, 경추성 두통을 유발하는 질환입니다. 손목터널증후군이나 어깨 질환과 증상이 겹칠 수 있어 정밀 감별이 중요합니다.
+- [척추관협착증](https://znwo0921-source.github.io/anyang-samsung-zion/condition/spinal-stenosis/): 척추 중앙의 신경이 지나가는 통로(척추관)가 퇴행성 변화로 좁아지면서 신경을 눌러, 조금만 걸어도 엉덩이와 종아리가 저리고 터질 듯 아파 주저앉아 쉬게 되는 대표적인 중장년 척추 질환입니다.
+- [만성요통 및 좌골신경통](https://znwo0921-source.github.io/anyang-samsung-zion/condition/chronic-sciatica/): 3개월 이상 이어지는 허리 통증이나 엉덩이 깊숙한 곳에서 허벅지 뒤쪽으로 뻗치는 좌골신경통을 말합니다. 디스크뿐 아니라 척추 후관절염, 천장관절 기능부전, 이상근 증후군 등 다양한 원인을 정확히 구분해야 반복 재발을 끊을 수 있습니다.
+- [요추염좌 (급성 허리 삐끗)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/lumbar-sprain/): 무거운 물건을 들거나 갑작스럽게 허리를 비틀었을 때, 요추를 지탱하는 인대와 근육 섬유가 늘어나거나 미세하게 손상되어 급성 통증과 근육 경직이 발생하는 상태입니다. 어르신의 경우 미세 압박골절과의 감별이 꼭 필요합니다.
+- [C-arm 실시간 신경차단술](https://znwo0921-source.github.io/anyang-samsung-zion/condition/carm-nerve-block/): 특수 이동형 X-ray 투시 장비(C-arm)로 척추뼈와 신경이 지나가는 통로를 실시간 영상으로 확인하면서, 가느다란 특수 바늘로 염증이 생긴 신경 주변에 정확히 약물을 주입해 통증과 저림을 가라앉히는 비수술 척추 시술입니다.
+- [오십견 (유착성 관절낭염)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/frozen-shoulder/): 어깨 관절을 감싸는 관절낭에 염증이 생기고 두꺼워져 들러붙으면서, 스스로 팔을 올리기도 어렵고 다른 사람이 들어 올려 주려 해도 각도가 제한되는 질환입니다. 밤에 아픈 쪽으로 누우면 통증이 심해지는 야간통이 특징입니다.
+- [회전근개질환 (충돌증후군 및 파열)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/rotator-cuff/): 어깨 관절을 안정적으로 움직여 주는 4개의 핵심 힘줄(회전근개)에 반복 마찰과 염증(충돌증후군)이 생기거나 힘줄이 부분적 혹은 완전히 찢어지는 질환입니다. 견주관절 세부전공 전문의가 힘줄 상태를 초음파로 직접 판독합니다.
+- [석회화건염](https://znwo0921-source.github.io/anyang-samsung-zion/condition/calcific-tendinitis/): 어깨 회전근개 힘줄 안에 돌처럼 단단한 칼슘 석회질이 침착되면서, 석회가 녹아 흡수되는 시기에 응급실을 찾을 정도로 갑작스럽고 극심한 어깨 통증을 유발하는 질환입니다.
+- [테니스엘보 및 골프엘보 (상과염)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/elbow-epicondylitis/): 손목을 펴고 굽히는 근육이 팔꿈치 뼈에 붙는 힘줄 부위에 반복 과부하가 쌓여 미세 파열과 퇴행성 변화가 생기는 질환입니다. 바깥쪽이 아프면 테니스엘보(외측상과염), 안쪽이 아프면 골프엘보(내측상과염)로 구분합니다.
+- [손목터널증후군 (수근관증후군)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/carpal-tunnel/): 손목 안쪽의 좁은 통로(수근관)가 두꺼워진 인대 등에 의해 좁아지면서 손바닥과 손가락 감각을 담당하는 정중신경이 눌려 손 저림과 통증, 엄지 근력 저하를 유발하는 질환입니다.
+- [방아쇠수지 (협착성 건초염)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/trigger-finger/): 손가락을 굽히는 힘줄이 지나가는 터널(활차)이 좁아지거나 힘줄이 부어, 손가락을 굽혔다 펼 때 방아쇠를 당기듯 ‘딸깍’ 걸리며 통증이 발생하는 질환입니다.
+- [초음파 유도 관절 및 신경 주사](https://znwo0921-source.github.io/anyang-samsung-zion/condition/ultrasound-injection/): 고해상도 근골격 초음파(삼성메디슨 V5) 화면으로 피부 아래 근육, 힘줄, 인대, 관절강, 혈관과 신경을 실시간으로 확인하면서 병변에 정확히 약물을 주입하는 정밀 비수술 시술입니다.
+- [PRP 자가혈 조직재생 주사](https://znwo0921-source.github.io/anyang-samsung-zion/condition/prp-injection/): 환자 본인의 혈액을 소량 채취해 원심분리기로 혈소판이 풍부한 혈장(PRP)을 농축 추출한 뒤, 초음파를 보며 손상된 힘줄이나 관절 부위에 주입해 조직의 자연 치유와 재생을 돕는 치료입니다.
+- [퇴행성 무릎 관절염](https://znwo0921-source.github.io/anyang-samsung-zion/condition/knee-arthritis/): 무릎 뼈 끝을 감싸는 관절 연골이 오랜 사용과 노화로 서서히 닳아 얇아지면서, 뼈끼리 마찰과 염증이 생겨 통증, 부기(물 참), 관절 뻣뻣함이 나타나는 질환입니다.
+- [무릎 연골 및 인대손상](https://znwo0921-source.github.io/anyang-samsung-zion/condition/knee-ligament/): 축구, 농구, 러닝, 등산 중 갑작스러운 방향 전환이나 충격, 또는 중년 이후 쪼그려 앉는 동작에서 무릎 쿠션 역할을 하는 반월상연골판이나 전후방 십자인대, 측부인대가 찢어지거나 늘어나는 손상입니다.
+- [슬개건염 및 연골연화증](https://znwo0921-source.github.io/anyang-samsung-zion/condition/patellar-tendinitis/): 무릎뼈(슬개골) 아래쪽 정강뼈로 이어지는 힘줄에 염증이 생기는 슬개건염과, 무릎뼈 뒤쪽 연골이 약해져 압박 시 통증이 발생하는 연골연화증은 러닝, 등산, 헬스, 계단 오르내리기를 많이 하는 20~40대에서 매우 흔합니다.
+- [발목염좌 및 인대파열](https://znwo0921-source.github.io/anyang-samsung-zion/condition/ankle-sprain/): 발목이 안쪽으로 꺾이면서 바깥쪽 복숭아뼈 주변 인대가 늘어나거나 찢어지는 흔한 외상입니다. 초기 고정이 부족하거나 미세 견열골절을 놓치면 발목이 계속 접질리는 만성 발목 불안정성으로 이어집니다.
+- [족저근막염](https://znwo0921-source.github.io/anyang-samsung-zion/condition/plantar-fasciitis/): 발뒤꿈치 뼈에서 발가락까지 이어지는 두꺼운 섬유 띠(족저근막)에 반복적인 미세 손상이 쌓여 염증과 퇴행성 변화가 생기면서, 아침에 일어나 첫발을 디딜 때 찌릿한 뒤꿈치 통증을 유발하는 질환입니다.
+- [아킬레스건염](https://znwo0921-source.github.io/anyang-samsung-zion/condition/achilles-tendinitis/): 종아리 근육과 발뒤꿈치 뼈를 연결하는 몸에서 가장 크고 강한 힘줄인 아킬레스건에 반복 과부하로 염증과 미세 손상이 발생하는 질환입니다.
+- [체외충격파 치료 (ESWT)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/eswt-shockwave/): 피부 절개나 주사 바늘 없이 체외에서 고에너지 충격파를 통증 부위에 정확히 전달해, 만성적으로 굳고 혈류가 떨어진 힘줄과 인대에 미세 혈관 생성과 조직 재생을 촉진하는 비수술 치료입니다.
+- [스포츠 손상 재활](https://znwo0921-source.github.io/anyang-samsung-zion/condition/sports-rehab/): 골프, 테니스, 배드민턴, 야구, 러닝, 축구, 크로스핏 등 운동 중 발생한 급성 및 과사용 부상을 진단하고, 통증 해소를 넘어 다시 안전하게 스포츠 활동에 복귀할 수 있도록 근력과 동작 패턴까지 회복하는 진료입니다.
+- [교통사고 후유증 (자동차보험 진료)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/traffic-accident/): 차량 추돌 직후에는 긴장 때문에 통증을 잘 느끼지 못하다가 며칠 뒤부터 목, 허리 뻐근함, 두통, 어지럼, 어깨 및 손발 저림이 올라오는 편타성 손상과 타박상을 자동차보험으로 체계적으로 치료하는 진료입니다.
+- [수술 및 골절 후 재활](https://znwo0921-source.github.io/anyang-samsung-zion/condition/post-op-rehab/): 골절 깁스 제거 직후나 어깨 회전근개, 무릎 십자인대 및 인공관절, 척추 수술 이후 굳어버린 관절 가동범위를 안전하게 되찾고 약해진 근력을 회복해 일상으로 복귀하도록 돕는 재활 진료입니다.
+- [1대1 맞춤 도수치료](https://znwo0921-source.github.io/anyang-samsung-zion/condition/manual-therapy/): 전문의의 정확한 진단과 처방 아래, 숙련된 물리치료사가 손을 이용해 굳은 관절과 근막을 이완하고 척추 및 관절의 바른 정렬과 움직임을 회복시키는 비수술 수기 재활치료입니다.
+- [크라이오테라피 (저온 신장분사치료)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/cryotherapy/): 극저온 냉각 공기를 통증 및 부종 부위에 짧은 시간 정밀 분사해 피부 온도를 급속히 낮춤으로써, 신경 전달 속도를 늦추고 염증 반응과 부기를 빠르게 가라앉히는 저온 물리치료입니다.
+- [아쿠아베드 및 페인스크램블러](https://znwo0921-source.github.io/anyang-samsung-zion/condition/aqua-pain-scrambler/): 옷을 벗거나 물에 젖지 않고 따뜻한 수압 마사지로 척추와 전신 근육을 이완하는 AQUA Line G4 아쿠아베드와, 만성 신경병성 통증 신호를 무통증 신호로 전환해 뇌의 통증 인식을 줄이는 페인스크램블러 비수술 치료입니다.
+- [소아 정형 및 미세골절](https://znwo0921-source.github.io/anyang-samsung-zion/condition/pediatric-fracture/): 활동량이 많은 어린이와 청소년이 놀이터, 스포츠, 일상에서 발목, 손목, 팔꿈치를 다쳤을 때 일반 X-ray만으로 놓치기 쉬운 미세골절과 성장판 손상을 초음파와 원내 모바일 CT로 2중, 3중 정밀 확인하는 진료입니다.
+- [골절 금속고정 수술 (경피적 핀고정술)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/fracture-pinning/): 어긋난 손, 손목, 손가락, 발, 발목 골절을 실시간 C-arm 영상으로 확인하며 제자리에 정확히 맞춘 뒤, 피부를 최소한으로 절개해 금속 핀으로 고정함으로써 뼈가 변형 없이 올바르게 붙도록 돕는 수술입니다.
+- [열상 봉합술 (당일 미세 봉합)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/laceration-suturing/): 칼, 유리, 날카로운 모서리 등에 피부가 깊게 찢어졌을 때, 상처 내부의 이물질을 깨끗이 세척하고 아래쪽 힘줄이나 신경 손상 여부를 확인한 뒤 정교하게 봉합해 감염과 흉터를 줄이는 처치입니다.
+- [양성종양 절제술 (결절종, 표피낭종, 지방종)](https://znwo0921-source.github.io/anyang-samsung-zion/condition/tumor-excision/): 손목이나 발등에 생기는 물혹(결절종), 등이나 팔다리에 만져지는 표피낭종(피지낭종), 지방종 등 피부 아래 양성 혹을 초음파로 크기와 깊이를 확인한 뒤 국소마취로 낭벽까지 깔끔하게 제거하는 당일 수술입니다.
+
+## 원장님 건강 칼럼 (8편)
+- [안양역 정형외과, 병원 이름 지온(知ON)의 뜻을 말씀드립니다](https://znwo0921-source.github.io/anyang-samsung-zion/column/meaning-of-zion/): 안양(지역), 삼성(강북삼성병원 수련), 지온(知ON: 원인에 대한 탐구를 켜두다)이라는 이름에 담긴 진료 기준과 개원 이야기를 전합니다.
+- [걸을 때 다리 저림, 앉아서 쉬면 괜찮아지는 이유 (척추관협착증)](https://znwo0921-source.github.io/anyang-samsung-zion/column/walking-leg-numbness-stenosis/): 조금만 걸어도 엉덩이와 종아리가 묵직해지고 벤치에 앉아 쉬면 풀린다면 혈액순환 문제가 아니라 척추관협착증 신호일 수 있습니다.
+- [팔꿈치 통증, 바깥쪽인가요 안쪽인가요? 테니스엘보와 골프엘보 기준](https://znwo0921-source.github.io/anyang-samsung-zion/column/elbow-pain-tennis-vs-golf/): 물컵을 들거나 문고리를 돌릴 때 팔꿈치가 시큰거리는 상과염의 위치별 차이와, 스테로이드 반복 대신 조직재생을 고려하는 치료 기준을 정리합니다.
+- [밤마다 욱신거리는 어깨 통증, 오십견과 회전근개 파열 어떻게 다를까요](https://znwo0921-source.github.io/anyang-samsung-zion/column/night-shoulder-pain-frozen-vs-cuff/): 옷을 입기 어렵고 밤에 아픈 쪽으로 눕지 못하는 어깨 통증. 오십견, 회전근개 파열, 석회화건염의 감별법과 올바른 운동 기준을 설명합니다.
+- [날개뼈 안쪽 통증과 손 저림, 목디스크일까요 손목터널증후군일까요](https://znwo0921-source.github.io/anyang-samsung-zion/column/scapula-pain-neck-disc-vs-muscle/): 등 날개뼈 안쪽이 쑤시거나 손가락이 저릴 때, 단순 등 근육 뭉침과 목디스크, 손목터널증후군을 정확히 감별하는 기준을 정리합니다.
+- [계단 내려갈 때 시큰거리는 무릎 통증, 관절염과 슬개건염의 차이](https://znwo0921-source.github.io/anyang-samsung-zion/column/knee-arthritis-and-patellar-tendon/): 무릎 앞쪽과 아래쪽이 아픈 젊은 층의 슬개건염, 연골연화증과 50~70대 퇴행성 관절염의 단계별 비수술 관리 원칙을 안내합니다.
+- [정형외과 수술, 어디를 다쳤느냐에 따라 달라집니다 (당일 수술 기준)](https://znwo0921-source.github.io/anyang-samsung-zion/column/when-surgery-is-really-needed/): 수술을 직접 집도하는 정형외과 전문의가 말하는 비수술과 수술의 경계, 그리고 국소마취 당일 수술이 필요한 대표적인 6가지 질환.
+- [주말에 아이가 발목을 접질렸을 때, 일반 X-ray 외에 확인할 점](https://znwo0921-source.github.io/anyang-samsung-zion/column/pediatric-ankle-sprain-mobile-ct/): 아이가 뛰다 넘어져 발목이 붓고 디디기 아파할 때, 성장판 손상과 미세골절을 놓치지 않기 위한 검사 기준과 주말 진료 안내.
+
+## 공식 유튜브 영상
+- [내 혈액으로 하는 재생치료, PRP주사 설명드립니다!](https://www.youtube.com/watch?v=vDkKjwcnBdo): 무릎, 어깨, 팔꿈치 통증에 스테로이드 반복 대신 환자 본인의 혈액 속 성장인자를 활용하는 PRP 조직재생 주사의 원리와 적용 기준을 설명합니다.
+- [[안양삼성지온정형외과] 어깨통증 이게 중요합니다!!](https://www.youtube.com/watch?v=aNfPPMmicXI): 오십견과 회전근개 파열, 석회화건염은 증상이 비슷해도 치료 방향이 완전히 다릅니다. 어깨 통증 진단 시 꼭 확인해야 할 핵심 기준을 짚어드립니다.
+- [수많은 프로선수를 관리해온 스포츠전문의가 말하는 상과염 예방의 정석!](https://www.youtube.com/watch?v=5GdQPWJ2Wtc): 테니스엘보, 골프엘보(상과염)를 참거나 쉬기만 했을 때 재발하는 이유와 일상 속 올바른 예방 및 치료 기준을 전 두산베어스 팀닥터가 알려드립니다.
