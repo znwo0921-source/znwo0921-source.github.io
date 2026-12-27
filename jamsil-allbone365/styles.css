@@ -618,6 +618,77 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.2
 }
 .d-tag:hover .tag-arr, .p-tag:hover .tag-arr { opacity: 1; transform: translateX(2px); }
 
+/* Grouped Collapsible Catalog (Big Part / Category Buttons -> Expand Details) */
+.cg-bar {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.cg-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 9px 14px; border-radius: 999px;
+  background: var(--tint); border: 1px solid var(--line);
+  color: var(--navy); font-size: 14.5px; font-weight: 700;
+  font-family: inherit; cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.16s ease, box-shadow 0.18s ease;
+}
+.cg-btn:hover {
+  border-color: var(--sky); background: var(--sky-soft); transform: translateY(-1px);
+}
+.cg-btn.is-open {
+  background: var(--navy); border-color: var(--navy); color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(11, 31, 74, 0.16);
+}
+.cg-cnt {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px;
+  background: #FFFFFF; border: 1px solid var(--line);
+  color: var(--sky); font-size: 11.5px; font-weight: 800; line-height: 1;
+}
+.cg-btn.is-open .cg-cnt {
+  background: rgba(255, 255, 255, 0.18); border-color: rgba(255, 255, 255, 0.28); color: #FFFFFF;
+}
+.cg-chev {
+  font-size: 11px; opacity: 0.65; line-height: 1;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.cg-btn.is-open .cg-chev { opacity: 1; transform: rotate(180deg); }
+.cg-panel {
+  display: none;
+  margin-top: 12px; padding: 14px 16px; border-radius: 12px;
+  background: #F8FBFF; border: 1px solid #D3E4F8;
+}
+.cg-panel.is-open {
+  display: block;
+  animation: cgSlideIn 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes cgSlideIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.cg-panel-head {
+  font-size: 12.5px; font-weight: 700; color: var(--sky); margin-bottom: 9px;
+}
+.cat-proc-acc {
+  margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line);
+}
+.cat-proc-acc summary {
+  list-style: none; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 14px; border-radius: 9px;
+  background: var(--sky-soft); border: 1px solid #C6E0F7;
+  color: var(--navy); font-size: 13.5px; font-weight: 700;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+.cat-proc-acc summary::-webkit-details-marker { display: none; }
+.cat-proc-acc summary:hover, .cat-proc-acc[open] summary {
+  background: var(--sky); border-color: var(--sky); color: #FFFFFF;
+}
+.cat-proc-acc .cg-plus {
+  font-size: 15px; font-weight: 700; line-height: 1;
+  transition: transform 0.2s ease;
+}
+.cat-proc-acc[open] .cg-plus { transform: rotate(45deg); }
+.cat-proc-body { margin-top: 10px; }
+
 /* ── Brand Manifesto Band ── */
 .manifesto { text-align: center; position: relative; overflow: hidden; }
 .manifesto-quote { font-size: clamp(26px, 3.2vw, 40px); font-weight: 700; line-height: 1.35; letter-spacing: -0.025em; max-width: 820px; margin: 0 auto; color: #FFFFFF; }
