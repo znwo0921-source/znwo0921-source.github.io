@@ -59,6 +59,10 @@ html[lang="ko"] .hero-lead, html[lang="ko"] .sec-lead, html[lang="ko"] .sc-body 
   text-wrap: pretty;
 }
 .nw { white-space: nowrap; }
+.sbr { display: block; height: 0.36em; }
+.col-body p .sbr, .rel-cond-card p .sbr { display: inline; height: 0; }
+.pc-br { display: inline; }
+@media (max-width: 640px) { .pc-br { display: none; } }
 html[lang="zh-Hans"] body {
   font-family: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   word-break: normal;
@@ -703,7 +707,7 @@ html[lang="en"] .hero h1 { font-size: clamp(30px, 3.7vw, 48px); line-height: 1.2
 .skp-doc-name small { font-size: 15.5px; font-weight: 500; color: var(--mute); margin-left: 6px; }
 .skp-doc-spec { margin: 6px 0 0; font-size: 15px; font-weight: 700; color: var(--sky); }
 .skp-doc-quote {
-  margin: 14px 0 0; font-size: 15.5px; line-height: 1.66; color: var(--ink-sub); max-width: 410px;
+  margin: 14px 0 0; font-size: 15.5px; line-height: 1.72; color: var(--ink-sub); max-width: 455px;
 }
 .skp-doc-details {
   width: 100%; max-width: 420px; text-align: left;
