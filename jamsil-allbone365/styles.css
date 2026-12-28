@@ -297,9 +297,20 @@ body.light-header .site-header .lang-switch { background: var(--tint); border-co
 .site-header.scrolled .lang-btn.active, body.light-header .site-header .lang-btn.active { background: var(--navy); color: #FFFFFF; }
 
 .mobile-menu-btn {
-  display: none; width: 40px; height: 40px;
+  display: none; width: 40px; height: 40px; padding: 0;
   align-items: center; justify-content: center;
-  border-radius: 8px; border: 1px solid currentColor; opacity: 0.9;
+  border-radius: 9px;
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+.mobile-menu-btn svg { width: 20px; height: 20px; display: block; flex-shrink: 0; }
+.site-header.scrolled .mobile-menu-btn,
+body.light-header .site-header .mobile-menu-btn {
+  color: var(--navy);
+  background: var(--tint);
+  border-color: var(--line);
 }
 
 .mobile-drawer {
