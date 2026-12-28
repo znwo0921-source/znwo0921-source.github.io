@@ -959,11 +959,10 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 .mob-bar {
   display: none; position: fixed; left: 0; right: 0; bottom: 0; height: 60px; z-index: 58;
   background: var(--cobalt); color: #FFFFFF; border-top: 1px solid rgba(255, 255, 255, 0.16);
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
 }
 .mob-bar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: 11.5px; font-weight: 600; }
 .mob-bar a.pri { background: var(--cobalt-bright); }
-.mob-bar a.kko { background: var(--kakao); color: var(--kakao-ink); }
 .mob-bar svg { width: 18px; height: 18px; }
 
 /* ── RESPONSIVE ── */
